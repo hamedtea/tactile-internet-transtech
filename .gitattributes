@@ -2,6 +2,6 @@
 *.py   linguist-detectable=true
 *.tex  linguist-detectable=false
 # Don't count generated or data files
-results/**   linguist-generated=true
+results/**   linguist-generated=false
 data/**      linguist-vendored=true
 *.pdf        linguist-generated=false
