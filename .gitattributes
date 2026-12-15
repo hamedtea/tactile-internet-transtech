@@ -1,7 +1,7 @@
-# Show Python as the repository's main language
-*.py        linguist-detectable=true
-reports/**  linguist-documentation=true
-*.tex       linguist-detectable=false
-results/**  linguist-generated=true
-data/**     linguist-vendored=true
-*.pdf       linguist-generated=true
+# Count the Python code and the LaTeX reports in GitHub's language bar
+*.py   linguist-detectable=true
+*.tex  linguist-detectable=false
+# Don't count generated or data files
+results/**   linguist-generated=true
+data/**      linguist-vendored=true
+*.pdf        linguist-generated=false
