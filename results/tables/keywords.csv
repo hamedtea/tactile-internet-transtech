@@ -1,0 +1,1487 @@
+keyword,records
+5g,91
+reliability,29
+6g,25
+latency,23
+5g mobile communication,23
+iot,20
+haptic interfaces,19
+edge computing,18
+delays,18
+real-time systems,17
+wireless communication,17
+haptics,17
+blockchain,17
+internet of things,17
+haptic communication,16
+haptic communications,16
+urllc,16
+machine learning,14
+security,13
+artificial intelligence,13
+teleoperation,13
+authentication,12
+low latency,12
+mobile edge computing,12
+computer architecture,12
+resource management,12
+virtual reality,12
+robots,11
+ai,11
+sdn,11
+fog computing,11
+ultra-low latency,10
+quality of service,10
+augmented reality,10
+surgery,9
+network slicing,9
+federated learning,8
+software-defined networking,8
+network function virtualization,8
+standards,8
+qos,8
+user experience,8
+resource allocation,8
+network function virtualization (nfv),8
+optimization,8
+tactile sensors,7
+servers,7
+sensors,7
+task analysis,7
+metaverse,7
+wireless sensor networks,7
+accuracy,6
+training,6
+jitter,6
+key agreement,6
+packet loss,6
+extended reality,6
+remote surgery,6
+cloud computing,6
+fifth generation (5g),6
+robot sensing systems,6
+nfv,6
+mec,6
+quality of experience,5
+medical services,5
+healthcare,5
+tactile internet of things,5
+congestion control,5
+telesurgery,5
+industries,5
+deep learning,5
+feature extraction,5
+reinforcement learning,5
+0,5
+ultra reliable low latency communication,5
+ultra-high reliability,5
+industry 4.0,5
+testbed,5
+cyber-physical systems,5
+internet of things (iot),5
+robotics,5
+bandwidth,5
+smart contract,4
+data models,4
+multi-access edge computing,4
+sensor,4
+protocols,4
+heuristic algorithms,4
+remote robotic surgery,4
+robotic surgery,4
+industry 4,4
+low-latency,4
+teleoperators,4
+human-in-the-loop,4
+telerobotics,4
+5g network,4
+fpga,4
+haptic device,4
+internet,4
+vr,4
+wireless networks,4
+throughput,4
+cloud,4
+autonomous vehicles,4
+5g and beyond,4
+digital twins,3
+synchronization,3
+elliptic curve cryptography,3
+ror model,3
+computational modeling,3
+visualization,3
+data compression,3
+haptic feedback,3
+clustering,3
+edge intelligence,3
+virtualization,3
+delay,3
+force feedback,3
+internet of drones,3
+transformer,3
+measurement,3
+performance evaluation,3
+b5g,3
+jigsaws dataset,3
+noma,3
+texture recognition,3
+bilateral teleoperation,3
+wimax,3
+remote control,3
+hardware,3
+network coding,3
+tactile iot,3
+multi-connectivity,3
+wireless fidelity,3
+streaming media,3
+smart manufacturing,3
+beyond 5g,3
+codecs,3
+new radio (nr),3
+next generation networking,3
+nonorthogonal multiple access (noma),3
+grant-free,3
+deep learning (dl),3
+end-to-end delay,3
+haptic devices,3
+transport protocols,3
+ieee 1918.1,3
+software-defined network,3
+routing,3
+costs,3
+6g mobile communication,3
+telepresence,3
+internet of skills,3
+ar,3
+lte,3
+gfdm,3
+security and privacy,3
+lte-a,3
+qoe,3
+d2d,3
+e-health,3
+tactile sensing,3
+mptcp,3
+quality of service (qos),3
+haptic,3
+cellular networks,3
+healthcare applications,3
+rendering (computer graphics),2
+scyther tool,2
+cross-modal generation,2
+main-secondary,2
+smart cities,2
+reviews,2
+deep reinforcement learning,2
+tactile codec,2
+resource reservation,2
+actuator,2
+quic,2
+signal prediction,2
+neural network,2
+anticipatory networking,2
+human in the loop,2
+trajectory,2
+receivers,2
+skin,2
+emotion recognition,2
+kalman filter,2
+state estimation,2
+mtm,2
+psm,2
+human-computer interaction,2
+system performance,2
+rf-mems,2
+artificial intelligence (ai),2
+mems,2
+network security,2
+mobilenet,2
+5g networks,2
+non-orthogonal multiple access,2
+random access,2
+yarn,2
+manipulators,2
+transport protocol,2
+context awareness,2
+ieee 802,2
+transforms,2
+antennas,2
+body-area internet of things,2
+virtual reality (vr),2
+robotic arm,2
+prediction algorithms,2
+multisensory perception,2
+ofdm,2
+real-time communication,2
+massive connectivity,2
+protocol stack,2
+perceptual coding,2
+telemedicine,2
+medical robotics,2
+software-defined networking (sdn),2
+pandemics,2
+healthcare 4.0,2
+industrial automation,2
+industrial internet of things (iiot),2
+energy-efficiency,2
+data reduction,2
+fiwi networks,2
+fire-fighting drones,2
+uavs,2
+dynamic scheduling,2
+admission control,2
+bayes methods,2
+tactile glove,2
+real time,2
+long-term evolution (lte),2
+virtualized network function (vnf),2
+tactile cyber-physical systems,2
+modeling,2
+multi-access edge computing (mec),2
+market research,2
+human-robot interaction,2
+remote phobia treatment,2
+real-time compression,2
+informatics,2
+cloudlets,2
+energy efficiency,2
+fiber-wireless,2
+base stations,2
+time and wavelength division multiplexing,2
+human-machine interaction,2
+self-awareness,2
+simulation,2
+uav,2
+collaborative computing,2
+human-agent-robot teamwork (hart),2
+fiwi enhanced networks,2
+device-to-device communication,2
+real-time,2
+scalability,2
+fifth generation,2
+wireless body area networks,2
+random forests,2
+m2m,2
+software defined radio,2
+mission critical communication,2
+machine-to-machine (m2m),2
+flexible electronics,2
+joint placement and scheduling,2
+signal to noise ratio,2
+real-time wireless systems,2
+latency-reliability analysis,2
+data communication,2
+object representation,2
+mixed reality,2
+mtip,2
+time-sensitive applications,2
+semantics,2
+lyapunov optimization,2
+quality of experience (qoe),2
+middleware,2
+x reality,2
+stochastic optimization,2
+touch technology,2
+industrial communication,2
+time-sensitive networking,2
+p4,2
+deployment,2
+network architectures,2
+use case validation,2
+testbed federation,2
+networks,2
+ingr,2
+public networks,2
+wireless,2
+benchmarks,2
+roadmap,2
+and application-specific performance characteristic,2
+future networks,2
+connectivity demand patterns,2
+private networks,2
+new ip,2
+tactile perception,2
+energy harvesting,2
+scheduling,2
+haptic data,2
+vnf placement,2
+handover,2
+terahertz,2
+smart healthcare,2
+passive optical networks,2
+use cases,2
+industrial iot,2
+tactile device,2
+mobile edge cloud,2
+low-latency communications,2
+q-learning,2
+wireless multi-hop networks,2
+digital economy,2
+type approval,2
+certification,2
+tactile,2
+force,2
+uplink,2
+usability,2
+ml,2
+streaming applications,2
+digitalization,2
+self supervised learning,2
+tactile display,2
+step response,2
+immersive experience,1
+application characteristics,1
+application requirements,1
+design considerations,1
+systems architecture,1
+immersive learning,1
+ethics,1
+resists,1
+impersonation attacks,1
+implicit attacks,1
+healthcare monitoring,1
+authentication framework,1
+tactile friction,1
+friction,1
+closed-loop learning (cll),1
+force measurement,1
+federated learning (fl),1
+high reliability,1
+prototypes,1
+sensor systems,1
+actuators,1
+haptic tele-operation system,1
+haptic tele-operation platform,1
+peer-to-peer,1
+distributed federated learning,1
+immersive communications,1
+surveys,1
+machine-to-machine communication,1
+sixth-generation,1
+fifth-generation,1
+and radio resource allocation,1
+vibrotactile,1
+tactile communication,1
+force-tactile,1
+con-strained online convex optimization,1
+random forest,1
+ensemble,1
+wearable,1
+beyond 5g/6g.,1
+delay-sensitive applications,1
+stackelberg game,1
+game theory,1
+force estimation,1
+dl for time-series,1
+delay bound relaxation,1
+end to end delay,1
+network calculus,1
+analytical models,1
+threat assessment,1
+consumer industry,1
+scyther,1
+reflectivity,1
+image reconstruction,1
+image color analysis,1
+retinex theory,1
+long-haul tactile internet,1
+image fusion,1
+lighting,1
+propagation delay,1
+negative latency,1
+aerospace electronics,1
+communication networks,1
+quality assessment,1
+signal matching,1
+kinematics,1
+kinematic characteristics,1
+ultra-low power,1
+on-off keying (ook),1
+logic gates,1
+transceivers,1
+energy consumption,1
+adaptive,1
+clocks,1
+millimeter-wave (mm-wave),1
+wireless sensor network,1
+envelope detector,1
+low noise amplifier (lna),1
+transistors,1
+low-noise amplifiers,1
+duty cycling,1
+millimeter wave devices,1
+robotic skin,1
+non-coherent receiver,1
+ferv39k,1
+slowr50,1
+dfew,1
+self-attention,1
+slowfast networks,1
+facial expression,1
+haptic texture,1
+haptic surface,1
+3d graphics,1
+smart resilience,1
+ng-epon,1
+seba,1
+rfog,1
+ti,1
+voltha,1
+unbalanced classification,1
+convergence,1
+double deep q-networks,1
+siso,1
+mimo,1
+power domain,1
+weaf mnecosystem,1
+future networks (fn),1
+beyond-5g (b5g),1
+physical unclonable function,1
+inversibility and commutativity,1
+security vulnerabilities,1
+local binary convolution,1
+convnext,1
+gtos-mobile,1
+gtos,1
+kth-tips-2,1
+resnet,1
+dtd,1
+immersive applications,1
+mobile internet,1
+ultra reliable low latency,1
+wifi,1
+joint uplink/downlink,1
+finite projective plane,1
+multimedia tactile internet,1
+multiple access,1
+intelligent sensors,1
+strain,1
+sensor phenomena and characterization,1
+rlnc,1
+non -orthogonal multiple,1
+non-dominated sorting genetic algorithm,1
+access,1
+probability,1
+genetic algorithm,1
+iii,1
+successful computation,1
+best user selection,1
+multiuser,1
+qos provision,1
+network protocols,1
+network revenue optimization,1
+tactile traffic,1
+network architecture,1
+wireless ip,1
+industrial robot,1
+perception,1
+development,1
+aging,1
+signal-to-noise,1
+sensory augmentation,1
+neuromodulation,1
+multisensory,1
+deterministic network calculus,1
+end-to-end delay upper bound,1
+performance analysis,1
+video-tactile latency scheduler (vitals),1
+11ax,1
+ultralow latency (ull),1
+11ax standard,1
+802,1
+wi-fi 6,1
+multiplexing,1
+statistical model checking(smc),1
+formal verification,1
+tutorials,1
+society 5,1
+cryptanalysis,1
+rina,1
+future internet,1
+next generation network architecture,1
+haptic and video flows,1
+network optimisation,1
+epidermal sensors,1
+flexible electronic,1
+auto-tuning antennas,1
+integrated circuits,1
+fingerprint recognition,1
+codes,1
+radiofrequency identification,1
+communication system security,1
+augmented reality (ar),1
+ultra-reliable and low-latency communications (urllc),1
+avispa,1
+real-or-random (ror),1
+predictive models,1
+prediction control,1
+teleoperations,1
+tele-healthcare,1
+multi-modal,1
+standardization,1
+long-term evolution (lte)-a,1
+ultrareliable and low-latency communications (urllcs),1
+wireless local area networks (wlans),1
+industrial wireless,1
+remote operation,1
+bluetooth,1
+networked control systems (ncss),1
+wireless control,1
+haptic codecs,1
+multiple access schemes,1
+waveform multiplexing,1
+full-duplex communications,1
+learning systems,1
+round-trip time (rtt),1
+fog computing (fc),1
+1-ms challenge,1
+decision making,1
+healthcare 4,1
+variational autoencoding,1
+tactile internet of things (iot),1
+vision-based tactile ontology,1
+tactile ontology,1
+internet of touch,1
+service function chaining,1
+fifth-generation (5g) networks,1
+semiotics,1
+offloading,1
+latency reduction,1
+smart sensor nodes,1
+api,1
+round-trip time,1
+network function virtualisation,1
+multiple-access techniques,1
+1 ms challenge,1
+feedback,1
+tactile signal reconstruction,1
+multi-objective bayesian approach,1
+phantom omni,1
+robotic,1
+uncertainty,1
+subjective-objective evaluation,1
+multiobjective bayesian approach,1
+end-to-end (e2e) performance,1
+network condition,1
+gaussian process,1
+kernel approximation,1
+traffic prediction,1
+tiny machine learning,1
+6gciohe theoretical framework,1
+cognitive data intelligence,1
+cognitive healthcare,1
+distributed cloud,1
+network orchestration,1
+ultrareliable and low-latency communications (urllc),1
+user space,1
+service function chain (sfc),1
+kernel space,1
+low-latency network softwarization,1
+utility optimization,1
+mission-critical internet of things (mc-iot),1
+latency analysis,1
+cybersickness,1
+tools,1
+step response analysis,1
+soft robotics,1
+force distribution sensor,1
+printing,1
+matrices,1
+mobile edge computing (mec) slicing,1
+educational institutions,1
+fifth-generation mobile communication technology (5g),1
+system dynamics,1
+moesp,1
+noise,1
+kalman filters,1
+state-space methods,1
+smart gloves,1
+fuzzy extractor,1
+goal-oriented semantic communication,1
+discrete mode decomposition,1
+shapley mode value,1
+fiber-wireless (fiwi) access networks,1
+fx fronthaul (fx-fh),1
+decentralized co-dba,1
+human-in-the-loop (hitl),1
+fiber backhaul sharing,1
+ultra-reliable and low-latency communication (urllc),1
+nanotechnology,1
+micromechanical devices,1
+semiautonomous robots,1
+assisted teleoperation,1
+soft robot,1
+robot collective,1
+avatar,1
+tactile robot,1
+self-driving vehicle,1
+dual decomposition,1
+admm,1
+power efficiency,1
+mutual authentication,1
+physically unclonable functions,1
+mobile handsets,1
+medical treatment,1
+mobile ad hoc clouds,1
+ti-sdoans,1
+iiot/5g,1
+ti-dwba,1
+stretch reduction,1
+markov decision process,1
+icn,1
+malicious switch detection,1
+human to machine interaction,1
+cellular network,1
+human-machine adaptation,1
+goal-directed behavior,1
+intelligent networks,1
+correlation,1
+dictionaries,1
+sparse coding,1
+object tracking,1
+detectors,1
+feature learning,1
+queuing delay,1
+transmission delay,1
+end-to-end (e2e) delay,1
+network service (ns),1
+tactile internet cognizance,1
+hybrid caching,1
+device-to-device (d2d),1
+next-generation internet architecture,1
+cross-layer transport protocol stack,1
+high-precision networking,1
+in-network computing,1
+bandwidth allocation,1
+self-organizing networks,1
+backhaul awareness,1
+epon,1
+downlink-uplink decoupling,1
+heterogeneous cloud radio access network,1
+3 standard,1
+energy harvesting (eh),1
+radio frequency (rf),1
+rf passives,1
+internet of everything (ioe),1
+eh-mems,1
+5g communications,1
+end-to-end latency,1
+passive optical lans,1
+predictive resource allocation,1
+haptic traffic characterization,1
+haptic sample forecasting,1
+smart farming,1
+nyusim,1
+dft-based channel estimation,1
+multi-factor authentication,1
+posture,1
+efficiency,1
+ambient assisted living,1
+robot,1
+5g tactile internet,1
+bandwidth reservation,1
+unsupervised learning,1
+ultra-reliable and low-latency communications,1
+tele robotics,1
+hmi,1
+hci,1
+human-robot symbiosis,1
+human-centric design,1
+fiwi enhanced lie-a hetnets,1
+ai embedded mec,1
+spreading ownership,1
+lte-u,1
+unlicensed band,1
+traffic balancing,1
+haptic encoding,1
+haptic delivery,1
+resource optimization,1
+d2d communication,1
+edge resource sharing,1
+media access protocol,1
+array signal processing,1
+millimeter wave communication,1
+directional antenmnas,1
+gain,1
+multi-modal media networks,1
+haptic data reduction,1
+interface,1
+architecture,1
+radio access net-work,1
+tactile/haptic communications,1
+applications,1
+hoip,1
+admission control (ac),1
+cloud radio access network (c-ran),1
+video-surveillance,1
+markov models,1
+ethernet,1
+cloud-ran,1
+fronthaul,1
+task migration,1
+cloudlet,1
+model mediation,1
+context-awareness,1
+dynamic multi-robot task allocation,1
+hart,1
+task allocation,1
+fiber-wireless (fiwi),1
+uav flock control,1
+virtual function placement and chaining,1
+low-delay communications,1
+multipath,1
+c-ran,1
+virtual reality video streaming,1
+real-time guarantees,1
+cooperative driving,1
+cooperative adaptive cruise control (cacc),1
+shake128,1
+keccak,1
+hash-based signatures,1
+hardware accelerator,1
+post-quantum cryptography,1
+xmss,1
+system model,1
+haptic packet rate reduction,1
+learning from demonstration,1
+learning quality,1
+3g and wifi,1
+voip,1
+qos. 5g,1
+1ms challenge,1
+delay sensitive applications,1
+scma,1
+effective bandwidth,1
+queuing model,1
+ontology,1
+owl,1
+rooted delay-constrained minimum spanning tree,1
+dynamic algorithm,1
+traffic engineering,1
+information-centric networking,1
+intelligence-enabled networking,1
+5g scenarios,1
+deafness problem,1
+mmwave band,1
+beam alignment problem,1
+blockage problem,1
+frequency-modulated differential chaos shift keying (fmdcsk),1
+enhanced energy-based detector (eed),1
+internet-of-things (iot),1
+ultrawideband (uwb),1
+5g mobile networks,1
+slicing,1
+low-delay video communication,1
+video delay distribution,1
+android application,1
+glass-to-glass video delay measurement,1
+mobile communications,1
+request/response,1
+ti metadata (tim),1
+webrtc,1
+handshake,1
+heart disorientation,1
+puf,1
+complex systems,1
+time-based one-time password,1
+model mediated,1
+ultra-short delay,1
+machine type communications,1
+electromyogram,1
+fatigue,1
+two-sided exchange stable,1
+cloud-based radio access network,1
+dynamic network slicing,1
+dynamic network architecture,1
+sdn control-plane,1
+green cloud radio access networks (cran),1
+industrial-tactile internet of things (iot),1
+5g millimeter wave communications,1
+deterministic control,1
+ultra-dense network,1
+industrial control system,1
+tactile internet industrial,1
+dnc,1
+industrial internet of things (2iot),1
+intelligent manufacturing,1
+machine type communication,1
+green tactile internet of things,1
+green cloud computing,1
+sdn control plane,1
+big data,1
+green industrial internet of things,1
+deterministic virtual private networks,1
+smart systems,1
+silicon photonics,1
+predictive dynamic bandwidth allocation algorithm,1
+passive optical local area network,1
+microwave ceramics,1
+ltcc,1
+microwave dielectrics,1
+microwave applications,1
+dielectric resonators,1
+ultcc,1
+network slice,1
+tactile computing,1
+near-sensor computing,1
+memristors,1
+in-memory computing,1
+robotic hands,1
+dexterous manipulation,1
+convolutional neural networks (cnns),1
+fire detection,1
+surveillance,1
+embedded vision,1
+uncertain internet of things (iot) environment,1
+disaster management,1
+image classification,1
+data privacy,1
+behavioral sciences,1
+diffusion model,1
+offline reinforcement learning,1
+multimodal distribution,1
+quantum communication,1
+intelligent transportation system,1
+smart nation,1
+energy trading,1
+smart city,1
+remote robotic surgery (rrs),1
+stopping theory,1
+hybrid automatic repeat request (harq),1
+fulcrum code,1
+forward error correction (fec),1
+meta-learning,1
+maml,1
+adaptive coding,1
+network softwarization,1
+software-defined iot,1
+four-state hidden markov model,1
+informer model,1
+position estimation,1
+psychohaptic,1
+decoding,1
+bit rate,1
+residual product quantizer,1
+discrete cosine transforms,1
+convolution,1
+calibration,1
+autoencoder,1
+vectors,1
+vibrotactile codec,1
+multimedia communication,1
+media,1
+three-dimensional displays,1
+lossy compression,1
+propagation losses,1
+byzantine identification,1
+closed-loop learning,1
+capacitor,1
+theoretical concepts,1
+electrostatic brake,1
+passive actuator,1
+proof-of concept,1
+electrically conductive,1
+grasping modeling,1
+geometry supervised,1
+3d pose regression,1
+multi-view pose estimation,1
+variable precision computing,1
+computational complexity,1
+confidence interval,1
+computing precision,1
+new radio,1
+federated reinforcement learning,1
+mac protocol,1
+uppaal,1
+model checking,1
+context-aware authentication,1
+quantum security,1
+qkd,1
+multipath quic,1
+multipath protocols,1
+forecasting,1
+labeling,1
+operational semantics,1
+timing,1
+assembly,1
+time series forecasting,1
+memory,1
+human-robot collaboration,1
+matching theory,1
+contract theory,1
+access control,1
+concurrent multipath transfer,1
+proximal policy optimization,1
+block chain,1
+production,1
+vaccine distributions,1
+covid-19,1
+unmanned aerial vehicles,1
+drugs,1
+vaccines,1
+future pandemics,1
+collaboration,1
+5g and 6g cellular networks,1
+kpis,1
+digital twin,1
+node failure rate (nfr),1
+computation-time,1
+consumer electronics,1
+resources allocations,1
+selection,1
+cloud-native,1
+random linear network coding,1
+wireless communications,1
+business,1
+automation,1
+0 architecture,1
+tacnet 4,1
+tactile internet and artificial intelligence,1
+pipelines,1
+programmable data planes,1
+energy minimization,1
+finite blocklength,1
+ir-harq,1
+augmented and virtual reality,1
+5g and beyond 5g,1
+haptic communication systems,1
+material attribute estimation,1
+ultra reliable low latency communication (urllc),1
+haptic interpersonal communication,1
+</bold>,1
+h-h,1
+beyond 5g<bold>,1
+smartnic,1
+clinical decision support systems,1
+robotic surgical procedures,1
+clinical skills,1
+bufferbloat,1
+packet priority,1
+p4 data plane,1
+active queue management (aqm),1
+vnf ordering,1
+quantum network,1
+quantum entanglement,1
+sfc management,1
+differential pulse code modulation (dpcm) algorithm,1
+gaussian process regression (gpr),1
+electrodes,1
+noise reduction,1
+real-time performance,1
+pulse modulation,1
+tactile interaction information,1
+wireless testbed,1
+software defined radios,1
+kussmaul breathing,1
+c-band,1
+diabetic ketoacidosis (dka),1
+peak detection algorithm,1
+crosshaul,1
+next generation fronthaul,1
+backhaul,1
+cloud ran,1
+augmented/virtual reality,1
+immersive internet,1
+review,1
+tactical communications,1
+military networks,1
+emerging technologies,1
+self-driving,1
+urban areas,1
+internet of vehicles (iovs),1
+automobiles,1
+humanin-the-loop (hitl),1
+driverless vehicles,1
+human-on-the-loop (hotl),1
+human-vehicle coactivity,1
+vehicles,1
+intelligent transportation systems,1
+containers,1
+process control,1
+search problems,1
+application state transfer,1
+intent,1
+network operations,1
+network programming models,1
+service assurance,1
+bpp,1
+high precision networking,1
+research challenges,1
+service management,1
+subjective quality assessment,1
+objective,1
+vibrotactile compression,1
+vibrotactile quality assessment,1
+solidity,1
+ethereum,1
+programmable data-planes,1
+tacnet 4.0,1
+kpi,1
+industrie 4.0,1
+nanonetwork,1
+human-to-machine applications,1
+optical network units,1
+solid modeling,1
+bandwidth allocation scheme,1
+channel allocation,1
+lstm-dwba,1
+oan,1
+buffer bloat,1
+active queue management,1
+rtp,1
+ns-3,1
+docker containers,1
+degradation,1
+network slice embedding,1
+mission critical systems,1
+nfv resource allocation,1
+electronic mail,1
+volunteer computing,1
+multi-modal feedback,1
+transdisciplinary,1
+piano pedagogy,1
+user research,1
+human-centered design,1
+piano learning,1
+technology acceptance,1
+multi-objective,1
+open ran,1
+reinforcementlearning,1
+bandwidth utilization,1
+boolean satisfiability problem,1
+time perceptive stream,1
+ultra low latency,1
+gate scheduling,1
+edge cloud meter,1
+mobile cache,1
+nonlinear control,1
+energy management,1
+fifth generation (5g) tactile communication,1
+device-to-device (d2d) communication,1
+model predictive control (mpc),1
+volunteer computing (vc),1
+android malware,1
+oracles,1
+cyber-physical-social systems (cpss),1
+robo-nomics,1
+on-chaining,1
+internet of no things,1
+rl,1
+control systems,1
+deterministic end-to-end delay,1
+queue management,1
+switches,1
+cellular core,1
+cellular control plane,1
+neutrino sources,1
+consistency,1
+geo-replication,1
+robotic telesurgery,1
+bit error rate,1
+generalized frequency division multiplexing,1
+walsh-hadamard transform,1
+mobility,1
+edge cloud,1
+mpsoc,1
+sdr,1
+service functions virtualization,1
+service migration,1
+qos-awareness,1
+vnf forwarding graph,1
+virtual network function,1
+long term evolution,1
+assignment and scheduling,1
+human plus machine hybrid activities,1
+non-gaussian channel,1
+impulse noise,1
+overlap frequency domain equalization,1
+wavelet transform,1
+linear precoding,1
+multi-carrier non-orthogonal multiple access,1
+ultra high reliability,1
+successive interference cancellation,1
+bsg,1
+multi-modality,1
+ieee,1
+3gpp,1
+ietf,1
+ultra-low latency communication,1
+remote gaming,1
+tse,1
+social vr,1
+videoconferencing,1
+poc,1
+edge,1
+flow control,1
+virtual testbed,1
+network emulator,1
+robotic simulator,1
+epidermal electromagnetics,1
+radiofrequency finger augmentation device,1
+image edge detection,1
+ions,1
+cameras,1
+tactile interoperability,1
+web of tactile,1
+time sensitive networking,1
+ultra-reliable low latency communications,1
+multi-cell scheduling,1
+multipoint,1
+rrm,1
+mtc,1
+wearables,1
+geographically distributed machine learning,1
+dynamic bayesian networks,1
+micro-/nano-technologies micro-/nano-electronics,1
+nems,1
+super-iot,1
+flow-based analysis,1
+artificial immune systems,1
+rootkits,1
+multi-agent systems,1
+multimedia,1
+takagi-sugeno,1
+fuzzy-pi,1
+fuzzy,1
+r&d,1
+rfid,1
+tactile-oriented vision,1
+smart,1
+phobia tele-treatment,1
+network function virtualizalion,1
+deep q-network,1
+user association,1
+microgrid communications,1
+smart grid,1
+small cell networks,1
+all reality,1
+ubiquitous computing,1
+reliability analysis,1
+manets,1
+content discovery,1
+mobility models,1
+prediction,1
+heterogeneous wireless networks,1
+multi-layered network architecture,1
+contact classification,1
+network modeling,1
+pulse and lattice scaling,1
+adaptive communications,1
+time-frequency multiplexing,1
+cognitive radio,1
+mmse,1
+receiver structure comparison,1
+zf,1
+mf,1
+remote environment emulation,1
+human-to-machine communications,1
+ai-embedded cloudlet,1
+interference mitigation and spectrum sharing,1
+spectral efficiency,1
+incentive mechanism,1
+stochastic game,1
+wireless resource allocation,1
+virtual selfish queue,1
+uav-5g-vne,1
+virtual resource allocation,1
+virtual network embedding,1
+latency-aware,1
+network planning,1
+flexibility,1
+elastic optical networks,1
+routing and spectrum assignment,1
+eeg,1
+classes of service,1
+time division multiple access,1
+quality of sevice,1
+enhanced distributed channel access,1
+open-loop harq,1
+vehicular communication,1
+autonomous driving,1
+carrier sense multiple access,1
+input-queued switch,1
+delay-constrained traffic,1
+capacity region,1
+polling sequence arrangement,1
+ultra-low delay,1
+connectivity of space,1
+telecommunication network,1
+digital inequality,1
+the far east,1
+siberia,1
+signal delay,1
+digital urban agglomeration,1
+live migration,1
+peer-to-peer communications,1
+low complexity communication techniques,1
+espar antennas,1
+diversity systems,1
+sensitivity analysis,1
+queueing theory,1
+ieee 802.11,1
+m/g/1,1
+hcca,1
+industrial internet,1
+dynamic programming,1
+resource scheduling,1
+iot mobile technology,1
+multi-rat,1
+virtualisation,1
+orchestration,1
+benchmarking,1
+caching,1
+life-cycle data management,1
+semantic communications,1
+networking architecture,1
+pervasive sensing,1
+personalized healthcare,1
+human digital twin,1
+on-body communications,1
+edge-cloud collaboration,1
+piezoelectric sensors,1
+strain measurements,1
+piezoresistive sensors,1
+capacitive sensors,1
+electrical impedance tomography,1
+privacy,1
+connection security,1
+systematics,1
+physical layer security,1
+service security,1
+ai security,1
+telerobotic surgery,1
+5g technology,1
+multi-console telesurgery,1
+6g: thz (terahertz) communication,1
+holographic connectivity,1
+spectrum sharing,1
+information and communication technologies (ict),1
+"ai, internet of things (iot), blockchain technology",1
+terahertz communications,1
+mm-wave,1
+metasurfaces,1
+backscatter communications,1
+drone-based communications,1
+optical wireless communications,1
+cross-modal communications,1
+multi-modal service,1
+audio-visual,1
+e-skin,1
+wires,1
+humanoid robot,1
+sensor arrays,1
+data handling,1
+scalable,1
+prosthesis,1
+wiring,1
+wearable system,1
+sensing,1
+wiring management,1
+agv,1
+intelligent factory,1
+autonomous industrial equipment,1
+amr,1
+lean manufacturing,1
+factory of the future,1
+enabling technology,1
+usage scenario,1
+key performance indicator,1
+bloom filter,1
+unmanned aerial vehicles (uavs),1
+medical supplies,1
+toolkits,1
+resistive touch sensing,1
+wire-lessdevices,1
+tangible user interfaces,1
+immersive services,1
+open ran (o-ran),1
+cross reality (xr),1
+ip networks,1
+holography,1
+adaptation models,1
+human computer interaction,1
+human-machine interaction system,1
+target tracking,1
+velocity control,1
+downlink,1
+closed-loop control,1
+kinaesthetic haptic feedback,1
+visuo-haptic,1
+wearable devices,1
+tactile haptic feedback,1
+systematic review,1
+data transmission,1
+protocol,1
+communication,1
+network,1
+data integration frameworks,1
+tactile internet.,1
+fusion,1
+multimodal,1
+neural processing unit,1
+ai-enabled offloading,1
+edge ai,1
+haptic deadband encoding,1
+business models,1
+market drivers,1
+iot2,1
+interoperability,1
+industrial internet of things,1
+vnf scheduling,1
+job shop scheduling,1
+schedules,1
+intelligence,1
+attenuation,1
+time-domain analysis,1
+couplings,1
+damping,1
+impedance,1
+deflection-domain control,1
+input devices,1
+artificial touch,1
+biomimetic robotics,1
+active sensing,1
+vibrissae,1
+openwrt,1
+codel,1
+multiagent systems,1
+goal-oriented communications,1
+task-oriented communications,1
+multi-uav systems,1
+5g self-organized networks,1
+smart manufacturing plants,1
+sensor data,1
+robot-assisted surgery,1
+assistance systems,1
+industrial artificial intelligence systems (iaiss),1
+adversarial examples,1
+robustness,1
+generative adversarial networks (gan),1
+radio resource slicing,1
+radio resource allocation,1
+autonomous 5g service,1
+intelligent 5g service,1
+immersive 5g service,1
+public 5g services,1
+omnipresent 5g service,1
+source coding professional communication,1
+information systems,1
+tactile internet computers and information processing,1
+computers and information processing,1
+passive haptic feedback,1
+texture,1
+texture perception,1
+compressed sensing,1
+new developments,1
+review of field,1
+networking,1
+rnn,1
+cnn,1
+phonocardiogram (pcg),1
+signal classification,1
+transmit diversity,1
+modulation,1
+estimation,1
+whole-body tactile sensing,1
+soft haptics,1
+vision-based tactile sensing,1
+distributed cache,1
+games,1
+power control,1
+potential game,1
+fog/edge computing,1
+mobile health,1
+mec networks,1
+5g-csys,1
+ehealth,1
+healthcare services,1
+m-health,1
+artificial neural network,1
+fibre-wireless networks,1
+dynamic bandwidth allocation,1
+trials,1
+simulations,1
+mulsemedia,1
+tunable band-notch behavior,1
+single/dual notch behavior,1
+overlay cognitive radio applications,1
+frequency-agile wlan notched antennas,1
+independent controlling notched behavior,1
+lower and upper wlan,1
+uwb,1
+c5 concept,1
+contentment club,1
+health,1
+c5 center,1
+empathetic intelligence,1
+serenity club,1
+c5 therapist,1
+i5 stages,1
+perceptual club,1
+haptic aps,1
+social robotics,1
+science communication,1
+textile-based sensors,1
+sensor glove,1
+human-robot-interaction,1
+ultra-reliable low latency,1
+telehaptics,1
+network latency,1
+tourism,1
+ambient-robot interaction,1
+3d simulation,1
+wire-less iot communication,1
+ambient intelligence,1
+tactile interfaces,1
+haptic interface,1
+tangible interfaces,1
+testbeds,1
+tactile sensor,1
+glove-through,1
+haptic-through,1
+educational applications,1
+ai enhanced mec,1
+ftt-5g networks,1
+connected robotics,1
+multisensory applications,1
+tactile experience,1
+3d printing,1
+bim,1
+awareness,1
+time-critical wireless communications,1
+embodied media,1
+social element,1
+capability indicator,1
+future access network,1
+quasi-digital smart sensors,1
+ultra-low-power systems,1
+event based processing,1
+asynchronous digital logic,1
+impulse radio ultra wide band (ir-uwb),1
+lc network,1
+filter,1
+delay line,1
+distributed,1
+impulse response,1
+bessel function,1
+array,1
+tactile workshop,1
+haptica,1
+bodyworkshop,1
+richard shusterman,1
+buruno munarri,1
+somaesthetics,1
+mobile devices,1
+tactile feedback,1
+haptic display,1
+mediated communication,1
+wearable computing,1
+slipping sensor,1
+object touch,1
+conductive elastomer,1
+force sensor,1
+gripping force,1
+object grasp,1
+tactile information,1
+visually impaired,1
+data processing,1

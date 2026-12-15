@@ -1,0 +1,541 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+\graphicspath{{figures/}}
+\captionsetup{font=small,labelfont=bf}
+\setlist{itemsep=2pt,topsep=4pt}
+\newcommand{\wos}{Web of Science}
+
+\title{Beyond Science Fiction: The Tactile Internet for Industrial Teleoperation}
+\author{Hamed Talebian\thanks{Department of Computer Science and Electrical Engineering,
+        Mid Sweden University, Sundsvall, Sweden. firstname.lastname@miun.se}}
+\date{29 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Industrial teleoperation means controlling machines and robots in a factory,
+plant or hazardous site from another location. Today it relies mostly on video
+and cabled links. The Tactile Internet would add touch and force feedback over
+wireless networks that are fast and reliable enough for an operator to act on
+a remote machine as if it were at hand. This report examines whether the
+Tactile Internet for industrial teleoperation is an emerging technology or
+still a vision. A citation analysis of 500 \wos{} records shows that 172 of
+the 488 records from 2014 onwards deal with industry or teleoperation, and that
+this share has grown to more than 40\% in recent years. Recent developments
+point to a maturing field: the IEEE 1918.1 and 1918.1.1 standards are
+published, 5G network slicing and edge computing are being tailored to
+industrial control, prediction and machine learning relax the latency limit,
+and research has moved from vision papers to virtual testbeds, prototypes and
+measurements over real 5G networks. These advances make new capabilities
+possible, such as operating machines in hazardous places with a sense of touch,
+remote maintenance by experts, and wireless closed-loop control on the factory
+floor. Beyond individual applications, the Tactile Internet could change where
+industrial skills are applied and how humans and robots share work, while
+raising new questions of safety, security and employment. The Tactile Internet
+for industrial teleoperation is no longer science fiction but an emerging
+technology in development.
+\end{abstract}
+
+% ---------------------------------------------------------------------------
+\section{Tactile Internet for industrial teleoperation}
+
+The Tactile Internet is a communication network that can carry touch and
+control, in addition to voice, video and data, fast and reliably enough for a
+person to act on a remote object as if it were at hand. The term was
+introduced by Fettweis in 2014~\cite{fettweis2014}. A widely used working
+definition describes it as a network capable of delivering real-time control,
+touch, and sensing and actuation information through sufficiently reliable,
+responsive and intelligent connectivity~\cite{aijaz2019}.
+
+Industry was among the first application areas named for the concept, and it
+remains one of the largest. Fettweis already listed manufacturing among the
+sectors the Tactile Internet would change~\cite{fettweis2014}, and later
+reviews treat industrial automation and teleoperation as core use
+cases~\cite{aijaz2019,promwongsa2021}. \emph{Industrial teleoperation} is the
+part of this field in which a human operator controls a remote robot or
+machine. The operator works a haptic device, the commands travel over the
+network to the robot, and force, touch, video and audio return to the
+operator (Figure~\ref{fig:arch}). Unlike fully automated control, the human
+stays in the loop and contributes judgement and skill that machines cannot yet
+provide~\cite{maier2018,haddadin2019}.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{industrial_architecture}
+\caption{Industrial teleoperation over the Tactile Internet. The three domains
+follow the reference architecture of IEEE 1918.1~\cite{holland2019}.
+Commands flow to the robot and haptic, visual and audio feedback flows back to
+the operator.}
+\label{fig:arch}
+\end{figure}
+
+The architecture has three parts~\cite{holland2019,promwongsa2021}. The
+\emph{operator domain} holds the human and the haptic device. The
+\emph{network domain} carries commands and feedback. The \emph{controlled
+domain} holds the industrial robot, its sensors and the machine or plant it
+works on.
+
+What sets industrial teleoperation apart is its requirements. Haptic feedback
+closes a control loop through the human operator, so delay and lost packets do
+not only reduce quality. They can make the system unstable or unsafe.
+Depending on the task, round-trip latency must stay in the order of 1 to
+10\,ms with very high reliability~\cite{aijaz2019,sachs2019}. If the system
+responds in around one millisecond, the operator cannot tell whether the
+machine is local or remote~\cite{vandenberg2017}. Wired fieldbuses meet such
+targets inside a single machine cell. The Tactile Internet aims to meet them
+over wireless links and across sites, using 5G ultra-reliable low-latency
+communication (URLLC), network slicing and edge
+computing~\cite{simsek2016,sachs2019,ge2020}. A second building block is
+haptic communication: dedicated codecs compress force and touch signals by
+exploiting the limits of human perception~\cite{steinbach2012,steinbach2019}.
+
+% ---------------------------------------------------------------------------
+\section{Recent developments}
+
+Six recent developments make the Tactile Internet particularly interesting for
+industrial teleoperation:
+\begin{enumerate}
+\item \textbf{The standards are published.} The haptic codec standard IEEE
+  1918.1.1-2024~\cite{ieee1918_1_1} came out on 14 June 2024, and the baseline
+  standard IEEE 1918.1-2024~\cite{ieee1918_1}, covering use cases, definitions,
+  architecture and functions, was published on 23 January 2026. Interoperable
+  haptic devices are a precondition for factories that mix equipment from
+  different vendors.
+\item \textbf{Networks are being tailored to industrial control.} Work has
+  moved from general 5G visions to network designs for mission-critical
+  industrial traffic: bandwidth reservation for bursty URLLC
+  traffic~\cite{hou2018}, network function virtualisation for mission-critical
+  IoT services~\cite{ge2020}, adaptive low-latency 5G for Tactile Internet
+  services~\cite{sachs2019}, and zero-touch networks that configure themselves
+  with artificial intelligence~\cite{ridhawi2022}. The 6G vision papers, a
+  separate group in the co-citation map~\cite{saad2020,letaief2019,giordani2020},
+  frame the next step.
+\item \textbf{Prediction relaxes the latency limit.} Instead of only making the
+  network faster, recent work predicts the haptic signal or the operator's
+  action so the control loop tolerates delay and loss. Examples are deep-learning
+  force estimation~\cite{kokkinis2025}, signal prediction for teleoperation
+  under packet loss~\cite{vahedifar2025}, and edge intelligence based on
+  reinforcement learning for delay-sensitive industrial
+  applications~\cite{islam2022}.
+\item \textbf{Robots are becoming tactile.} Robots with joint torque sensing
+  and compliant control can feel and react to contact. Haddadin and colleagues
+  describe them as the central embodiment of the Tactile
+  Internet~\cite{haddadin2019}. With such robots, a remote operator can do
+  contact-rich tasks such as assembly and handling instead of only moving
+  parts in free space.
+\item \textbf{Security has become a safety question.} When commands to an
+  industrial robot travel over a wireless network, a forged or delayed command
+  can cause physical damage. Recent work proposes end-to-end authentication
+  schemes designed for the tactile Industrial Internet of
+  Things~\cite{guo2024}. Security and authentication appear in 38 of the 172
+  industrial and teleoperation records in the sample (Appendix~\ref{app:ind}).
+\item \textbf{Work has shifted from vision papers to built systems.} The
+  sample includes a virtual testbed for tactile industrial IoT
+  services~\cite{islam2021}, a tactile cyber-physical testbed that spans two
+  cities~\cite{gnani2024}, a multi-connection transport protocol tested over
+  5G~\cite{rico2023} and formally verified~\cite{rico2023verif}, a haptic
+  teleoperation platform~\cite{zhang2025haptop}, measurements over real 5G
+  deployments~\cite{hernandezgobertti2025} and a fabricated 60\,GHz receiver
+  chip~\cite{morath2024}. ``Testbed'', ``prototype'', ``experiment'' or
+  ``implementation'' appears in 62 of the 172 industrial and teleoperation
+  records, more than any other topic.
+\end{enumerate}
+Taken together, industrial teleoperation over the Tactile Internet now has
+published standards, networks designed for its traffic, robots that can feel,
+and testbeds, while its hardest requirement is relaxed by prediction instead of
+met by speed alone.
+
+% ---------------------------------------------------------------------------
+\section{New capabilities and applications}
+
+The citation analysis (Appendix~\ref{app:ind}) shows industrial teleoperation
+moving from a vision of what networks could carry to specific capabilities and
+the applications built on them.
+
+\subsection{New capabilities}
+
+\begin{itemize}
+  \item \textbf{Operating machines at a distance with a sense of touch.}
+        Combining low-latency networks with haptic devices and tactile robots
+        lets an operator control a remote machine and feel the forces it
+        meets, instead of relying on video
+        alone~\cite{antonakoglou2018,haddadin2019}.
+  \item \textbf{Delivering industrial skills, not only data.} An experienced
+        technician or engineer can apply their skill on a machine in another
+        plant or country without travelling~\cite{simsek2016,aijaz2017}.
+  \item \textbf{Wireless closed-loop control.} Control loops that today need
+        cables can run over 5G URLLC, so that robots and machines can be moved
+        and reconfigured more easily~\cite{aijaz2019,sachs2019}.
+  \item \textbf{Teleoperation across long distances.} Physics limits how far a
+        1\,ms round trip can reach. Prediction and edge intelligence reduce the
+        delay the operator perceives even when the network delay is
+        longer~\cite{kokkinis2025,vahedifar2025,islam2022}.
+  \item \textbf{Interoperable touch.} The haptic codec standard IEEE 1918.1.1
+        lets haptic devices and robots from different vendors exchange
+        kinesthetic and tactile data~\cite{ieee1918_1_1,steinbach2019}.
+\end{itemize}
+
+\subsection{Applications}
+
+\begin{itemize}
+  \item \textbf{Work in hazardous environments.} Handling dangerous
+        materials or operating equipment in places that are unsafe for people,
+        such as sites with radiation, toxic substances or extreme heat, with
+        the operator in a safe control room~\cite{aijaz2019,promwongsa2021}.
+  \item \textbf{Remote maintenance and expert support.} A specialist guides
+        or carries out repairs on a machine in a remote plant, reducing
+        downtime and travel~\cite{aijaz2019,lema2017}.
+  \item \textbf{Flexible and reconfigurable production.} Wireless control of
+        robots and machines lets production lines be rearranged without
+        rewiring~\cite{aijaz2019,ge2020}.
+  \item \textbf{Contact-rich assembly and handling.} Tactile robots let a
+        remote operator perform delicate tasks that need force control, such
+        as fitting parts or handling fragile objects~\cite{haddadin2019}.
+  \item \textbf{Remote control of vehicles and mobile machines.} Teleoperation
+        of mobile robots, cranes and vehicles, with the human as a supervisor
+        who takes over when automation fails~\cite{kuru2021,lema2017}.
+  \item \textbf{Training and skill transfer.} Workers learn a manual task by
+        feeling an expert's movements, and robots learn from human
+        demonstrations~\cite{simsek2016,haddadin2019}.
+\end{itemize}
+
+Most of these applications exist today as testbeds, prototypes and simulations
+rather than deployed industrial services~\cite{islam2021,gnani2024,
+zhang2025haptop}. The capabilities they depend on, low-latency 5G and 6G
+networks, haptic codecs, tactile robots and predictive control, are now being
+standardised and tested, which is what makes them an emerging technology.
+
+% ---------------------------------------------------------------------------
+\section{Beyond products: transforming industrial work}
+
+The significance of the Tactile Internet for industry may reach well beyond
+the applications described above. Each earlier network generation changed
+industry. The fixed Internet connected offices and supply chains, the mobile
+Internet connected workers in the field, and the Industrial Internet of Things
+connected machines and sensors. The Tactile Internet is presented as the next
+step, a network that carries not only information but physical action and
+touch~\cite{aijaz2017,promwongsa2021}. If that holds, its effect on industry
+would be less a new product than a new infrastructure on which industrial work
+is reorganised.
+
+The Internet made information work independent of place. The Tactile Internet
+aims to do the same for manual and technical skills, a ``democratization of
+skill''~\cite{simsek2016}. A skilled operator, technician or engineer could
+work on machines in several plants from one place, and scarce industrial skills
+could reach regions where they are missing~\cite{sachs2019}. This would change
+the geography of industrial work: where factories are located, where skilled
+workers live, and how expertise is shared between sites.
+
+The Tactile Internet also places the human in the control loop of remote
+machines. This raises the question of whether it will automate industrial work
+or augment it. Maier and colleagues argue for augmentation: treating the human
+as a member of a team of intelligent machines and designing systems that help
+advance the human condition~\cite{maier2016,maier2018}. This matches the
+human-centred direction of Industry~5.0 and Society~5.0, which build on
+cyber-physical systems but put people at the centre~\cite{mourtzis2021}.
+Which path is taken is a social choice as much as a technical one.
+
+The economic effects could be large. Early business-case analyses found that
+low-latency 5G applications, including industrial remote control, could create
+new revenue for network operators and new services for
+industry~\cite{lema2017}. As with the Internet, the main value may come less
+from the network itself than from the services and new forms of work built on
+top of it: remote operation centres, maintenance as a service, and shared
+access to skilled operators.
+
+A transformative technology also raises new problems. When commands to an
+industrial robot travel over a network, security becomes a question of physical
+safety for workers and equipment~\cite{guo2024}. Responsibility for an accident
+is harder to assign when the operator, the network and the machine belong to
+different organisations, possibly in different countries. Remote work on
+machines could create new jobs in operation centres but also move work away
+from local plants. These questions are only beginning to be addressed in the
+literature, and they will shape whether the impact of the Tactile Internet on
+industry is broadly beneficial.
+
+% ---------------------------------------------------------------------------
+\section{Conclusion}
+
+This report set out to establish whether the Tactile Internet for industrial
+teleoperation is a real and emerging technology or a concept still confined to
+vision papers. The evidence from the citation analysis points to the first.
+Industry and teleoperation have been part of the field since its beginning, and
+they account for about a third of the records analysed, with a share above
+40\% in recent years. The most-cited industrial papers come from both
+universities and industry, among them Ericsson Research.
+
+The field is also maturing. Its standards have been published, 5G networks are
+being designed for industrial control traffic, robots are becoming tactile, and
+the 1\,ms challenge is addressed through prediction and machine learning as
+well as faster networks. Research has moved from describing what the Tactile
+Internet could do to building and testing it, with virtual and cross-city
+testbeds, transport protocols tested over 5G, haptic teleoperation platforms
+and dedicated hardware. These advances make new capabilities possible:
+operating machines at a distance with a sense of touch, delivering industrial
+skills rather than only data, and wireless closed-loop control. The Tactile
+Internet for industrial teleoperation is therefore best described as a
+technology in development: past the stage of an idea, and not yet a deployed
+industrial product.
+
+\bibliographystyle{IEEEtran}
+\bibliography{industrial}
+
+% ---------------------------------------------------------------------------
+\appendix
+\section{Citation analysis}\label{app:cit}
+
+A citation analysis of 500 \wos{} records on the ``Tactile Internet'', written
+by 1,425 authors in 64 countries, shows a field that took off after 2014 and
+has published more than 40 papers a year since 2018. This appendix first
+describes the sample, then the industrial and teleoperation records within it,
+and finally the structure of the field as a whole.
+
+\subsection{Data and method}
+
+The term entered the literature with Fettweis's 2014 article in \emph{IEEE
+Vehicular Technology Magazine}~\cite{fettweis2014}, which is also the most-cited
+work in this analysis. The records were exported on 13 November 2026 with their
+full reference lists. Table~\ref{tab:sample} describes the sample.
+
+\begin{table}[H]
+\centering
+\caption{The sample analysed.}
+\label{tab:sample}
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\toprule
+Records & 500 (261 articles, 206 conference papers, 19 reviews, 14 other) \\
+Publication years & 1991 to 2026, plus one early-access paper dated 2027 \\
+Authors & 1,425, affiliated in 64 countries \\
+Most frequent countries & China (86 papers), Germany (82), USA (70), Canada (59), India (46), England (42) \\
+Citations received & 14,737 in \wos{} \\
+Cited references & 19,814 in total, 14,593 distinct works outside the sample \\
+Citations inside the sample & 1,623 from one sample paper to another \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Three maps were built from the reference lists with a Python script:
+\begin{itemize}
+  \item \textbf{Co-citation network:} two works are linked when the same papers
+        cite both. Groups of linked works show the knowledge bases a field
+        rests on.
+  \item \textbf{Citation timeline:} the most-cited sample papers by year, with
+        the citations between them.
+  \item \textbf{Bibliographic coupling:} two papers are linked when they share
+        references. Groups show papers working on the same problem.
+\end{itemize}
+
+To identify industrial teleoperation work, the title, author keywords,
+\wos{} keywords and abstract of each record from 2014 onwards were searched
+for two sets of words: \emph{industry} (industrial, manufacturing, factory,
+production) and \emph{teleoperation} (teleoperation, remote control or
+operation, telerobotics, master--slave, leader--follower, bilateral control).
+
+% ---------------------------------------------------------------------------
+\subsection{Industrial teleoperation in the sample}\label{app:ind}
+
+Of the 488 records from 2014 onwards, 112 mention industry, 80 mention
+teleoperation and 20 mention both, giving 172 records (35\%) on industry or
+teleoperation. Their share has grown from about 30\% before 2020 to more than
+40\% in 2021, 2022 and 2025 (Figure~\ref{fig:indyears}).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{industrial_per_year}
+\caption{Sample records per year, and the records among them that deal with
+industry or teleoperation (blue). Percentages give the industrial and
+teleoperation share. The year 2026 is incomplete.}
+\label{fig:indyears}
+\end{figure}
+
+The topics of these 172 records show an engineering agenda centred on building
+and testing systems (Figure~\ref{fig:indtopics}). Testbeds, prototypes and
+experiments are the most frequent topic, followed by robots, security, edge
+computing and network slicing. Digital twins, a frequent theme in industrial
+research more broadly, appear in only four records.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{industrial_topics}
+\caption{Topics in the 172 records on industry or teleoperation, counted by
+keyword matching in title, keywords and abstract. A record can address several
+topics.}
+\label{fig:indtopics}
+\end{figure}
+
+Table~\ref{tab:indcited} lists the most-cited records that deal with both
+industry and teleoperation. They cover the business case, an industrial review,
+5G network design, tactile robots and the question of automation versus
+augmentation. Two of the seven, Lema et al.\ and Sachs et al., have authors at Ericsson Research in Sweden,
+and a Karlstad University group has tested a multi-connection transport protocol
+for the Tactile Internet over 5G~\cite{rico2023}.
+
+\begin{table}[H]
+\centering
+\caption{The most-cited sample records on both industry and teleoperation
+(citations in \wos{}).}
+\label{tab:indcited}
+\small
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}Xr@{}}
+\toprule
+Work & Topic & Citations \\
+\midrule
+Lema et al. 2017~\cite{lema2017} & Business case and technology analysis for 5G low-latency applications & 153 \\
+Aijaz and Sooriyabandara 2019~\cite{aijaz2019} & Review of the Tactile Internet for industries & 123 \\
+Sachs et al. 2019~\cite{sachs2019} & Adaptive 5G low-latency communication for Tactile Internet services & 91 \\
+Haddadin et al. 2019~\cite{haddadin2019} & Tactile robots as the central embodiment of the Tactile Internet & 63 \\
+Ge et al. 2020~\cite{ge2020} & 5G NFV-based Tactile Internet for mission-critical IoT services & 61 \\
+Hou et al. 2018~\cite{hou2018} & Bandwidth reservation for bursty URLLC traffic & 59 \\
+Maier et al. 2018~\cite{maier2018} & Automation or augmentation of the human & 42 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ---------------------------------------------------------------------------
+\subsection{Growth of the field}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{records_per_year}
+\caption{Records per publication year, 2014 to 2026 (488 of the 500 sample
+records). The year 2026 is incomplete.}
+\label{fig:years}
+\end{figure}
+
+The literature starts in 2014 and grows more than twentyfold in five years
+(Figure~\ref{fig:years}). Since 2018 the sample holds between 42 and 67 records
+for every complete year. Eleven sample records are dated 1991 to 2013. They
+deal with tactile sensors and tactile feedback on devices, and match the search
+words without being about the Tactile Internet as a network concept.
+
+\subsection{Key players and topics}
+
+Research is spread across 64 countries, with no single country dominating
+(Figure~\ref{fig:countries}). A paper with authors in several countries counts
+once for each.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.65\textwidth]{countries}
+\caption{The twelve most frequent of 64 countries.}
+\label{fig:countries}
+\end{figure}
+
+Sixteen of the 500 records have at least one author at a Swedish institution,
+placing Sweden sixteenth of 64 countries. Ericsson Research appears on seven of
+them, and Swedish-affiliated authors co-wrote four of the five most-cited works
+in the sample~\cite{simsek2016,maier2016,aijaz2017,holland2019}. For industrial
+teleoperation, Swedish work has focused on adapting 5G to low-latency industrial
+services~\cite{lema2017,sachs2019} and on transport protocols tested over
+5G~\cite{rico2023}.
+
+Author keywords describe an engineering agenda (Figure~\ref{fig:keywords}). The
+Tactile Internet is treated above all as a 5G application defined by latency and
+reliability targets, built on edge computing and the Internet of Things, and
+carrying haptic data.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{keywords}
+\caption{Most frequent author keywords in the 436 records that have them,
+leaving out the search term itself. Close variants are merged.}
+\label{fig:keywords}
+\end{figure}
+
+% ---------------------------------------------------------------------------
+\subsection{Co-citation network}
+
+The co-citation network shows 196 works cited by at least six sample papers
+(Figure~\ref{fig:cocitation}). It separates into six groups
+(Table~\ref{tab:groups}). The industrial review by Aijaz and
+Sooriyabandara~\cite{aijaz2019} sits in the central group with the vision and
+standards papers, which shows that industrial use is part of the field's core
+rather than a side topic.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{cocitation_network}
+\caption{Co-citation network of the 196 most-cited works, coloured by group.
+Circles are sample papers and diamonds are outside references; size shows the
+number of sample papers citing the work.}
+\label{fig:cocitation}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{Co-citation groups.}
+\label{tab:groups}
+\small
+\begin{tabularx}{\textwidth}{@{}cc>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Group & Works & Representative works & What it covers \\
+\midrule
+1 & 69 & Maier 2016, Holland 2019, Van den Berg 2017, Aijaz 2019 & Vision, standards, industrial use and low-latency network design \\
+2 & 56 & Fettweis 2014, Simsek 2016, Steinbach 2012, Steinbach 2019 & The founding concept and haptic communication \\
+3 & 21 & Aijaz 2017, Antonakoglou 2018, Sharma 2020 & Haptic communication over 5G and beyond \\
+4 & 19 & Promwongsa 2021, Ge 2020, Gholipoor 2020, Kroep 2024 & Recent surveys, network virtualisation and performance measurement \\
+5 & 18 & Saad 2020, Letaief 2019, Giordani 2020 & Visions of 6G \\
+6 & 13 & Osseiran 2014, She 2017, She 2018 & Radio foundations of ultra-reliable low-latency communication \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Research fronts}
+
+Bibliographic coupling of 124 sample papers published from 2022 onwards shows
+eight research fronts (Figure~\ref{fig:coupling}, Table~\ref{tab:fronts}).
+Several of them serve industrial teleoperation directly: network slicing and
+virtualisation, transport protocols and multi-connectivity, and signal
+prediction for teleoperation.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{bibliographic_coupling}
+\caption{Bibliographic coupling of 124 sample papers from 2022 onwards,
+coloured by research front.}
+\label{fig:coupling}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{Research fronts among the recent papers.}
+\label{tab:fronts}
+\begin{tabular}{@{}ccl@{}}
+\toprule
+Front & Papers & What the papers work on \\
+\midrule
+1 & 44 & Network slicing, architectures and surveys for 5G and 6G \\
+2 & 19 & Network function virtualisation and resource optimisation \\
+3 & 15 & Haptic codecs and learning-based quality of service \\
+4 & 10 & Authentication and security for remote surgery \\
+5 & 9  & Transport protocols and multi-connectivity \\
+6 & 6  & User experience, performance metrics and testbeds \\
+7 & 5  & Signal prediction and resource allocation for teleoperation \\
+8 & 4  & Position and delay estimation for remote robotic surgery \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Limits}
+
+The sample is 500 records, so counts describe the sample and not all
+publications. Industrial and teleoperation records were found by keyword
+matching, which can include records that mention industry only in passing and
+miss records that use other words. The counts in
+Section~\ref{app:ind} should therefore be read as approximate.
+
+\end{document}

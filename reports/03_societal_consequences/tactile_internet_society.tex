@@ -1,0 +1,788 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+\graphicspath{{figures/}}
+\captionsetup{font=small,labelfont=bf}
+\setlist{itemsep=2pt,topsep=4pt}
+
+\title{Touching Society: Societal Consequences and Alternative Futures of the
+Tactile Internet}
+\author{Hamed Talebian\thanks{Department of Computer Science and Electrical
+Engineering, Mid Sweden University, Sundsvall, Sweden.}}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The Tactile Internet promises to carry touch and physical action over
+networks, so that skills can be applied wherever they are needed. Its
+advocates compare it to the Internet itself, a technology that reshaped
+society far beyond its original purpose. This report examines the societal
+consequences the Tactile Internet could have by around 2040, across health
+and care, work and the economy, everyday life, and infrastructure and
+security. It distinguishes four kinds of consequences: intended benefits,
+recognised risks, unintended consequences and new dependencies. The analysis
+draws on a citation analysis of 500 Web of Science records and on wider
+research in economics, law and policy. It finds that the technical literature
+describes the benefits in detail but largely ignores the other three. The
+Tactile Internet could widen access to expertise, make dangerous work safer
+and support people who cannot travel. It could also expose manual and care
+work to global competition, turn bodily data into a privacy risk, hollow out
+local services, and make essential services depend on networks, vendors and
+energy systems in new ways. The report then explores five alternative futures
+for 2040, built on three critical uncertainties: whether a business case
+emerges, whether humans stay in control or machines take over, and whether
+governance is inclusive or fragmented. Current trends point toward a niche
+technology or a premium service for the few. The most desirable future, in
+which remote skills strengthen local professionals and reach those who need
+them, is plausible but will not arise by itself: it depends less on the
+technology than on how it is governed.
+\end{abstract}
+
+% ---------------------------------------------------------------------------
+\section{Introduction}
+
+New communication technologies rarely stay within the purposes for which they
+were designed. The Internet was built to share information between computers;
+it went on to change commerce, politics, work and personal relationships, with
+consequences that were often unforeseen. The Tactile Internet is presented as
+the next step in this sequence: a network that carries not only information
+but touch and physical action~\cite{fettweis2014,aijaz2017}. Its advocates
+describe a shift from networks that deliver content to networks that deliver
+skills and labour~\cite{aijaz2017}, and an ``Internet of Skills'' that could
+democratise labour as the Internet democratised knowledge~\cite{dohler2017}.
+
+If this vision is even partly realised, its consequences will reach well
+beyond the applications engineers have in mind. This report explores those
+consequences with a horizon of around 2040, long enough for 6G networks and
+mature haptic devices to be in use, and close enough to stay grounded in
+today's evidence. It considers four kinds of consequences:
+
+\begin{itemize}
+  \item \textbf{Benefits}: the intended and hoped-for effects.
+  \item \textbf{Risks}: harms that are already recognised and can be
+        anticipated.
+  \item \textbf{Unintended consequences}: side effects that follow from use of
+        the technology, often indirectly and often unnoticed at first.
+  \item \textbf{New dependencies}: systems, organisations and resources on
+        which society would come to rely.
+\end{itemize}
+
+The report draws on three kinds of evidence: a citation analysis of 500 Web of
+Science records on the Tactile Internet; the most-cited works in that
+literature; and wider research on the economics of remote work, the law of
+telemedicine and the security of communication networks. The technical
+literature is the main source for benefits, but it says little about the
+other categories: in the citation analysis, only three of 489 records from 2014
+onwards mention regulation, liability or ethics. The discussion of risks,
+unintended consequences and dependencies therefore relies more on other
+fields and on reasoning from analogous technologies, and should be read as an
+exploration rather than a forecast. Figure~\ref{fig:overview} summarises the
+main consequences discussed in the following sections.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{societal_consequences}
+\caption{Possible societal consequences of the Tactile Internet by around 2040,
+across four domains.}
+\label{fig:overview}
+\end{figure}
+
+% ---------------------------------------------------------------------------
+\section{Benefits}
+
+\subsection{Access to expertise}
+
+The central promise of the Tactile Internet is that skills become independent
+of place. The Internet of Skills is meant to match a need in one location with
+the best available skill in another~\cite{dohler2017}. A specialist surgeon,
+an engineer or a craftsperson could work wherever they are needed without
+travelling. For regions and countries with few specialists, this could be
+the most important benefit: expertise that is now concentrated in large cities
+and rich countries could reach rural areas and the Global
+South~\cite{simsek2016,sachs2019}.
+
+\subsection{Health and care}
+
+Remote robotic surgery, remote examination and rehabilitation are among the
+most frequently studied applications~\cite{promwongsa2021}. They could give
+patients faster access to specialists, reduce the need to transfer patients
+between hospitals, and support emergency care in remote places. For older
+people and people with disabilities, remote assistance and monitoring could
+support independent living at home~\cite{vora2019}, and human digital twins
+could make care more personal~\cite{chen2024}.
+
+\subsection{Safer and more inclusive work}
+
+Remote operation can take people out of dangerous environments: mines,
+nuclear sites, disaster zones, deep water or space. Robots on site would do
+the physical work, while human operators supply judgement and skill from a
+safe place~\cite{haddadin2019}. Remote work with physical tasks could also
+open jobs to people who cannot travel or relocate, such as people with
+disabilities or caring responsibilities.
+
+\subsection{Sustainability and resilience}
+
+If experts no longer need to travel, some business travel and patient
+transport could be avoided, with lower emissions. Remote operation could also
+help keep essential services running during crises such as pandemics, when
+physical presence is risky or impossible.
+
+% ---------------------------------------------------------------------------
+\section{Risks}
+
+\subsection{Physical harm from digital failures}
+
+When network messages move physical objects, a cyber attack, software fault
+or network outage can cause physical harm. An attack on a surgical robot is a
+threat to a patient's life~\cite{kumar2024,yang2025}. The Tactile Internet
+therefore turns cyber security into a question of physical safety, in health
+care, factories and transport alike.
+
+\subsection{Liability and jurisdiction}
+
+When a surgeon in one country operates on a patient in another, it is unclear
+whose law applies and who is liable when something goes wrong: the surgeon,
+the hospital, the robot maker, the software provider or the network operator.
+A recent review finds that the lack of a unified regulatory framework creates
+challenges of jurisdiction, licensing, liability and data security in
+cross-border telesurgery~\cite{elendu2025}. Similar questions will arise for
+remote work in industry and services.
+
+\subsection{Privacy of bodily data}
+
+Haptic devices record how a person moves, how hard they press and how they
+react. This data is personal: research on haptic biometrics shows that
+position, velocity, force and torque data from a haptic device can identify
+users~\cite{elsaddik2007}. Haptic data could also reveal health conditions,
+fatigue or stress. Without strong protection, it could be used for
+surveillance, profiling or discrimination.
+
+\subsection{Pressure on workers}
+
+If skills can be delivered remotely, workers in manual and care occupations
+who have so far been protected by the need to be physically present would face
+competition from workers in other countries. Baldwin describes a similar
+process in services as ``telemigration'': people working in one country while
+living in another, made possible by digital technology~\cite{baldwin2019}. The
+Tactile Internet could extend this to physical work.
+
+\subsection{Unequal access}
+
+The Tactile Internet needs advanced networks, edge computing and expensive
+devices. These will arrive first in rich regions and large organisations.
+Unless access is deliberately widened, the regions that would benefit most
+from remote expertise may be the last to receive it.
+
+% ---------------------------------------------------------------------------
+\section{Unintended consequences}
+
+\subsection{Telemigration and backlash}
+
+Remote physical work could change labour markets in ways no one intends. Wages
+in some occupations could be pushed down, and the gains would go mainly to
+those who are already the most competitive. Baldwin expects such pressure to
+provoke political backlash and protectionist ``shelter-ism'' that shields some
+jobs from remote competition~\cite{baldwin2019}. The Tactile Internet could
+become a new front in debates about globalisation.
+
+\subsection{Hollowing out of local services and skills}
+
+If a rural hospital can rely on remote specialists, it may employ fewer
+specialists of its own. Local skills would weaken, training opportunities
+would decline, and the region would become dependent on remote expertise. If
+the connection fails, there may be no one on site who can take over. The same
+could happen to local technical and craft skills.
+
+\subsection{Surveillance of remote workers}
+
+Every movement of a remote operator passes through the network and can be
+recorded. Employers could use this data to monitor performance in detail,
+increasing pressure on workers and shifting power toward employers and the
+platforms that organise remote work.
+
+\subsection{Rebound effects}
+
+Avoided travel saves energy, but low-latency networks, edge data centres,
+always-on devices and AI prediction consume it. If remote interaction
+becomes easy and cheap, people may use it far more than the travel it
+replaces. The net environmental effect is uncertain and could be negative.
+
+\subsection{Changing human relationships}
+
+Remote touch could connect separated families and isolated people. It could
+also be used to replace physical presence instead of supplementing it, for
+example in elderly care, with less human contact as a result. What it means to
+be present, to care and to be cared for may change in ways that are hard to
+foresee.
+
+\subsection{From remote control to automation}
+
+Data collected from remote human operators can be used to train autonomous
+robots. The Tactile Internet could therefore become a step toward replacing
+the very human skills it was designed to deliver. Whether it augments or
+automates human work is a design and policy choice~\cite{maier2018}.
+
+% ---------------------------------------------------------------------------
+\section{New dependencies}
+
+\subsection{The network becomes life-critical}
+
+Today, a network outage interrupts communication. With the Tactile Internet,
+it could interrupt an operation, a production line or a rescue. Networks would
+become life-critical infrastructure, requiring a level of reliability,
+redundancy and protection that public networks have never had to provide.
+The European Union already notes that many critical services depend on 5G
+networks~\cite{ec2023toolbox}; the Tactile Internet would deepen this
+dependence.
+
+\subsection{Dependence on a few vendors and on geopolitics}
+
+The equipment and standards behind the Tactile Internet come from a small
+number of companies. This concentration is already a policy concern: the EU's
+5G security toolbox recommends restricting high-risk suppliers, and the
+Commission warns of a risk of persistent dependency on such suppliers with
+serious consequences for critical
+infrastructure~\cite{nis2020toolbox,ec2023toolbox}. Robots, haptic devices and
+the chips inside them add further supply chains, exposed to trade conflicts
+and export controls.
+
+\subsection{Dependence on platforms and AI models}
+
+Remote skills will need platforms that match tasks with workers, manage access
+and handle payment. Such platforms could gain power over both workers and
+customers, as digital platforms have in other markets. Prediction models that
+hide network delay would also become part of safety-critical control loops: if
+a model predicts wrongly, a remote robot may move wrongly.
+
+\subsection{Dependence on energy and on remote expertise}
+
+The Tactile Internet depends on a stable electricity supply for networks, data
+centres and devices. Communities could also become dependent on expertise that
+is located elsewhere, sometimes in another country and under another
+jurisdiction, and that can be withdrawn by a contract, a price change or a
+political decision.
+
+% ---------------------------------------------------------------------------
+\section{Who is affected}
+
+The consequences described above will not fall evenly. Some groups and
+sectors stand to gain, some will both gain and lose, and some are mainly at
+risk. To see whose interests the research literature considers,
+Figure~\ref{fig:affected} shows how often the 489 records in the citation
+analysis mention each group. The colours show the expected position of each
+group, which is an assessment based on the preceding sections rather than a
+result of the counts.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.92\textwidth]{affected_groups}
+\caption{Groups affected by the Tactile Internet: share of the 489 records
+from 2014 onwards whose title, keywords or abstract mention each group.
+Colours show the expected position of each group (assessment).}
+\label{fig:affected}
+\end{figure}
+
+\subsection{Groups that mainly benefit}
+
+\begin{itemize}
+  \item \textbf{Manufacturers and industry} are the group the literature
+        mentions most, in about one in five records. Remote operation,
+        automation and flexible production promise higher productivity and
+        new services~\cite{sachs2019,haddadin2019}.
+  \item \textbf{Patients}, especially in regions without specialists, could
+        get faster access to expert care and surgery~\cite{promwongsa2021}.
+  \item \textbf{People with disabilities} and others who cannot travel could
+        gain new ways to work, learn and take part in social life.
+  \item \textbf{Rescue and hazardous-site workers} could do dangerous tasks
+        from a safe distance.
+  \item \textbf{Students and trainees} could learn manual skills from distant
+        experts.
+  \item \textbf{Network operators, equipment vendors and platform companies}
+        could gain new revenue and market power, although operators also carry
+        the investment risk~\cite{lema2017}.
+\end{itemize}
+
+\subsection{Groups that both benefit and face risks}
+
+\begin{itemize}
+  \item \textbf{Surgeons and clinicians} are divided. Leading specialists
+        could extend their reach across regions and countries, while local
+        clinicians may lose patients, training opportunities and status, and
+        all face unresolved questions of liability and
+        licensing~\cite{elendu2025}.
+  \item \textbf{Industrial operators and workers} could work more safely and
+        flexibly, but also under closer monitoring and with new skills
+        requirements.
+  \item \textbf{Drivers and transport workers} could benefit from safer remote
+        driving and support, but remote and automated operation could also
+        reduce the number of driving jobs.
+  \item \textbf{Older people and families} could stay in contact and receive
+        care at home~\cite{vora2019}, but remote touch could also replace,
+        rather than supplement, human presence.
+  \item \textbf{Rural and developing regions} could gain access to scarce
+        expertise, but only if networks reach them, and at the price of
+        depending on expertise and infrastructure controlled elsewhere.
+\end{itemize}
+
+\subsection{Groups mainly at risk}
+
+\textbf{Workers whose jobs can be done remotely} are the clearest group at
+risk. Manual and care work has so far been protected from global competition
+by the need to be physically present. If skills can be delivered over a
+network, these workers could face competition from lower-paid workers in
+other countries, as Baldwin's analysis of telemigration in services
+suggests~\cite{baldwin2019}. \textbf{Local service providers}, such as small
+hospitals and workshops, could lose business and staff to remote experts.
+\textbf{People and regions without access} would fall further behind if the
+benefits of remote expertise flow only to those who are already well
+connected.
+
+\subsection{Groups the literature overlooks}
+
+The counts show whose interests the research currently considers. The
+literature mentions industry four times as often as patients, and patients
+about four times as often as rural and developing regions, the very regions
+for which remote expertise is supposed to matter most. No record in the
+analysis discusses job losses, wages or the displacement of workers. The
+groups most likely to bear the costs of the Tactile Internet are therefore
+those least represented in its research. Including them, through social
+science research and through the participation of workers, patients and
+affected communities, would help ensure that the benefits are shared and the
+costs are addressed.
+
+% ---------------------------------------------------------------------------
+\section{Alternative futures}
+
+The consequences described so far are not fixed. Which of them materialise
+depends on how the technology develops and on choices that have not yet been
+made. This section explores alternative futures of the Tactile Internet up to
+around 2040, the development pathways that could lead to them, and the
+conditions under which each becomes more likely.
+
+\subsection{Approach}
+
+The scenarios follow a standard foresight approach. First, the main trends
+and the most critical uncertainties are identified. Two uncertainties that
+are both highly important and highly uncertain are then crossed to give four
+contrasting scenarios, and a fifth scenario describes what happens if
+adoption stalls. Finally, the scenarios are placed in the \emph{futures cone},
+which distinguishes \emph{possible} futures (those that could happen),
+\emph{plausible} futures (those that could happen given current knowledge),
+\emph{probable} futures (those likely to happen if current trends continue)
+and \emph{preferable} futures (those we would want to
+happen)~\cite{voros2003}. The scenarios are not predictions. They are
+tools for thinking about what could happen and what can be done about it.
+
+\subsection{Trends from the citation analysis}
+
+The citation analysis shows several trends that are likely to continue and
+that all scenarios share:
+
+\begin{itemize}
+  \item \textbf{Steady research activity}, with more than 40 records a year
+        since 2018 and a shift of attention from 5G to
+        6G~\cite{thabet2025}.
+  \item \textbf{A growing role for robotics}, which appears in about one in
+        five records before 2022 and in two in five since, and for AI and
+        prediction, which appear in more than one in five records.
+  \item \textbf{A focus on industry}: manufacturers and industry are the group
+        mentioned most often, in about one in five records.
+  \item \textbf{Research carried by public funding and universities}: 295 of
+        489 records name a funder, while only 35 have a company co-author.
+  \item \textbf{Little attention to governance and work}: only three records
+        mention regulation, liability or ethics, and none discusses job losses
+        or wages.
+\end{itemize}
+
+\subsection{Critical uncertainties}
+
+Three questions are both important and genuinely open, and their answers
+will shape the future:
+
+\begin{enumerate}
+  \item \textbf{Will there be a business case, and will 6G arrive in time?}
+        Operators may not invest without a clear business
+        case~\cite{lema2017}, and the strict requirements may only be met by
+        6G~\cite{thabet2025}. If the answer is no, adoption stalls.
+  \item \textbf{What will the role of humans be?} If robots and AI become
+        capable enough to work alone, remote human control may give way to
+        supervision of autonomous machines. If they remain limited, people
+        will keep acting at a distance through machines~\cite{maier2018}.
+  \item \textbf{Will governance and access be inclusive or fragmented?}
+        Common rules for liability, licensing and data, together with
+        investment in access, would spread the benefits widely. Fragmented,
+        market-led development would concentrate them~\cite{elendu2025}.
+\end{enumerate}
+
+The second and third uncertainties form the two axes of the scenario matrix
+in Figure~\ref{fig:matrix}. The first decides whether the Tactile Internet is
+adopted widely at all.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{scenario_matrix}
+\caption{Four scenarios for the Tactile Internet in 2040, defined by the role
+of humans and by governance and access, and a fifth scenario if adoption
+stalls. Desirability labels are the author's assessment.}
+\label{fig:matrix}
+\end{figure}
+
+\subsection{Five scenarios for 2040}
+
+\paragraph{A. Shared Skills.} The vision of the Internet of
+Skills~\cite{dohler2017} is largely realised. Remote experts support local
+surgeons, technicians and teachers, who remain in charge and keep their own
+skills. Public investment brings low-latency networks to rural regions;
+international agreements settle licensing and liability for cross-border
+practice; haptic data is protected as sensitive personal data. Patients,
+people with disabilities and remote regions gain most. Remaining tensions
+include the cost of the infrastructure and the pace of regulation.
+
+\paragraph{B. Premium Touch.} The technology works, but it is deployed mainly
+where it pays: in rich regions, large companies and private hospitals.
+Remote expertise becomes a premium service. Telemigration~\cite{baldwin2019}
+puts pressure on wages in manual and care work, prompting protectionist rules
+that shield some jobs and fragment the market. Gaps between connected and
+unconnected regions widen. This scenario extends current trends: development
+led by industry and with little attention to governance.
+
+\paragraph{C. Supervised Machines.} Robots and AI advance faster than
+expected and take over most routine physical work. The Tactile Internet
+becomes a safety and training layer: human supervisors step in for
+exceptions, teach robots by demonstration and take over in emergencies.
+Because governance is inclusive, the gains from automation are shared through
+taxes, training and social policy, and workers move into supervisory and
+care roles. The main risks are the loss of hands-on skills and dependence on
+AI systems.
+
+\paragraph{D. Platform Robots.} Automation advances fast, but governance stays
+weak. A small number of platforms own the robots, networks, haptic data and AI
+models. Physical work is automated with little regard for those displaced,
+and society comes to depend on systems it cannot inspect or control, supplied
+by a few vendors exposed to geopolitical
+conflict~\cite{nis2020toolbox,ec2023toolbox}. This scenario combines the risks
+and dependencies described earlier in their most severe form.
+
+\paragraph{E. Niche Touch.} No business case emerges, 6G is late, or no
+application drives demand. The Tactile Internet remains a specialised
+technology used in factories, research labs and a few hospitals, on private
+networks. Its societal consequences, good and bad, stay small. This is the
+most likely outcome in the near term and remains possible in 2040.
+
+\subsection{Pathways and conditions}
+
+Figure~\ref{fig:pathways} shows how the scenarios branch from today through
+three decision points. Each branch depends on conditions that can be observed
+and, to some extent, influenced.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{pathways}
+\caption{Development pathways from today to the five scenarios. Each question
+is a decision point; the years are indicative.}
+\label{fig:pathways}
+\end{figure}
+
+\begin{description}
+  \item[Q1 (around 2026--2030): adoption or stagnation.] Wide adoption
+        requires that operators invest in low-latency infrastructure, that
+        haptic devices become affordable, that 6G or alternative solutions such
+        as prediction meet the requirements~\cite{schulz2024}, and that at
+        least one application generates enough demand. Otherwise, the path
+        leads to \emph{Niche Touch}.
+  \item[Q2 (around 2030--2033): augmentation or automation.] If robots and AI
+        remain limited in unstructured tasks, humans stay in the loop and the
+        path leads toward \emph{Shared Skills} or \emph{Premium Touch}. If
+        robots become capable of working alone, and data from remote operators
+        is used to train them, the path leads toward \emph{Supervised
+        Machines} or \emph{Platform Robots}. Policy can shift this balance, for
+        example by requiring human oversight in safety-critical
+        work~\cite{maier2018}.
+  \item[Q3 (around 2033--2036): inclusive or fragmented governance.]
+        Inclusive outcomes require common rules for cross-border practice and
+        liability~\cite{elendu2025}, protection of haptic and bodily data,
+        public investment in access, competition among vendors and platforms,
+        and social policies for affected workers. Without them, the path leads
+        to \emph{Premium Touch} or \emph{Platform Robots}.
+\end{description}
+
+\subsection{Possible, plausible, probable and preferable futures}
+
+Figure~\ref{fig:cone} places the scenarios in the futures cone. The placement
+is an assessment based on the trends and uncertainties above.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{futures_cone}
+\caption{The scenarios in the futures cone~\cite{voros2003}. Probable futures
+lie close to current trends; plausible futures require larger but credible
+changes; possible futures include unlikely wild cards. The dashed ellipse marks
+the preferable futures. Placement is the author's assessment.}
+\label{fig:cone}
+\end{figure}
+
+\begin{itemize}
+  \item \textbf{Probable.} \emph{Niche Touch} and \emph{Premium Touch} lie
+        closest to current trends. The literature's focus on industry, the
+        weak engagement of operators, and the near absence of research on
+        governance and work all point in this direction if nothing changes.
+  \item \textbf{Plausible.} \emph{Shared Skills}, \emph{Supervised Machines}
+        and \emph{Platform Robots} require larger changes: either deliberate
+        policy and investment, or faster progress in robotics. They are
+        credible but not the default.
+  \item \textbf{Possible.} Wild cards lie at the edges of the cone. A
+        breakthrough in prediction could make real-time touch possible across
+        the globe~\cite{schulz2024}; a fatal attack on a remote surgical or
+        industrial system could lead to bans and set the field back by
+        years.
+  \item \textbf{Preferable.} \emph{Shared Skills} is the most desirable
+        scenario, because it combines the benefits with broad access and keeps
+        humans in charge. \emph{Supervised Machines} can also be acceptable if
+        the gains from automation are shared. Both are plausible but not
+        probable: they will not happen by themselves.
+\end{itemize}
+
+\subsection{Signposts}
+
+Early indicators can show which pathway is unfolding:
+
+\begin{itemize}
+  \item \textbf{Toward adoption:} operators offering guaranteed low-latency
+        services; commercial haptic devices at consumer prices; 6G
+        specifications that include tactile use cases.
+  \item \textbf{Toward automation:} robots handling unstructured tasks without
+        human help; remote-operation data being sold or used to train robots.
+  \item \textbf{Toward inclusive governance:} international agreements on
+        cross-border telesurgery; data protection rules for haptic data;
+        public programmes for rural low-latency access.
+  \item \textbf{Toward fragmentation:} national restrictions on remote work
+        from abroad; growing market concentration among platforms and vendors;
+        regulatory gaps exposed by accidents or attacks.
+\end{itemize}
+
+% ---------------------------------------------------------------------------
+\section{Steering toward a desirable future}
+
+The preferable future, \emph{Shared Skills}, differs from the probable ones
+mainly in its governance, not its technology. Moving toward it requires
+deliberate action on several fronts:
+
+\begin{itemize}
+  \item \textbf{Governance.} Clear rules for liability, licensing and
+        cross-border practice; data protection that treats haptic data as
+        sensitive personal data; and safety certification for remote operation.
+  \item \textbf{Design.} Systems built to augment human workers rather than
+        replace them; fail-safe behaviour when the connection is lost; and
+        local capacity kept as a back-up for remote expertise.
+  \item \textbf{Infrastructure policy.} Investment that reaches rural and poor
+        regions, diversity of vendors, and resilient networks for
+        life-critical uses.
+  \item \textbf{Labour policy.} Protection for workers exposed to remote
+        competition, and training for new roles.
+  \item \textbf{Research.} Studies of the economic, legal, ethical and social
+        effects alongside the technical work, which today dominates the
+        field~\cite{lema2017,thabet2025}.
+\end{itemize}
+
+% ---------------------------------------------------------------------------
+\section{Implications for research}
+
+The scenarios are not only stories about 2040; they also say something about
+what research is needed today. Research shapes which futures become
+possible: the questions studied now determine which problems will have
+solutions, and which will be discovered only when they cause harm. This
+section reflects on what the alternative futures mean for research priorities.
+
+\subsection{Three roles for research}
+
+The scenarios suggest three kinds of research, each with a different purpose:
+
+\begin{itemize}
+  \item \textbf{Robust research} is useful in every scenario. Reliability,
+        security, safe behaviour when connections fail, and energy efficiency
+        matter whether the future looks like \emph{Shared Skills} or
+        \emph{Platform Robots}.
+  \item \textbf{Steering research} makes the preferable future more likely.
+        It covers the conditions that separate \emph{Shared Skills} from
+        \emph{Premium Touch}: business models that make broad access viable,
+        rules for liability and cross-border practice, design that keeps
+        humans in charge, and investment in access.
+  \item \textbf{Early-warning research} prepares for the undesirable futures.
+        It monitors the signposts, studies effects on workers and dependencies
+        before they become entrenched, and develops responses that can be used
+        if the path turns toward \emph{Premium Touch} or \emph{Platform
+        Robots}.
+\end{itemize}
+
+Today's research is almost entirely of the first kind.
+
+\subsection{Where research attention is and where it is needed}
+
+Figure~\ref{fig:priorities} compares how much attention each research area
+receives in the citation analysis with how important it is for reaching the
+preferable future. Attention is measured; importance is an assessment based on
+the scenarios.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{research_priorities}
+\caption{Research priorities. Horizontal axis: share of the 489 records from
+2014 onwards that address each topic (log scale). Vertical axis: importance for
+reaching the preferable future (assessment based on the scenarios).}
+\label{fig:priorities}
+\end{figure}
+
+The pattern is clear. The topics that dominate the literature, reliability,
+scalability and latency, are necessary in every scenario but do not decide
+which scenario arises. The topics that do decide it are those the literature
+neglects: labour and jobs (no record), regulation, liability and ethics (three
+records), business models and cost (five records), access for rural and poor
+regions (six records) and field trials in real settings (five records). Even
+user studies and participation, and research on keeping humans in the loop,
+appear in fewer than one in twenty-five records. Only security and privacy are
+both important and widely studied.
+
+\subsection{Priority research questions}
+
+Table~\ref{tab:questions} lists research questions that follow from the
+scenarios, together with the uncertainty or scenario each one addresses.
+
+\begin{table}[H]
+\centering
+\caption{Priority research questions derived from the scenarios.}
+\label{tab:questions}
+\small
+\renewcommand{\arraystretch}{1.35}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.7cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{3.1cm}@{}}
+\toprule
+Area & Example research questions & Relevance \\
+\midrule
+Labour and work &
+Which occupations can be delivered remotely, and how would wages and job
+quality change? How can remote work be organised to protect workers? &
+Separates \emph{Shared Skills} from \emph{Premium Touch} and \emph{Platform
+Robots} \\
+Law and governance &
+Who is liable when remote operation fails? How can licensing and standards of
+care work across borders? How should haptic and bodily data be protected? &
+Q3: inclusive or fragmented governance \\
+Access and equity &
+What does it cost to bring tactile-grade connectivity to rural and poor
+regions, and who should pay? Who benefits, and who is left out? &
+Q3; the core of \emph{Shared Skills} \\
+Economics &
+Which applications create enough value to justify the infrastructure? Which
+business models support broad access rather than premium services? &
+Q1: adoption or \emph{Niche Touch} \\
+Human-centred design &
+How can remote support strengthen local skills rather than replace them?
+How should control be shared between humans and autonomous machines? &
+Q2: augmentation or automation \\
+Resilience and dependencies &
+What happens when the network, a vendor or an AI model fails? How can open
+standards and vendor diversity reduce lock-in? &
+Guards against \emph{Platform Robots} \\
+Real-world evidence &
+How do tactile systems perform in hospitals, factories and homes, with real
+users, over long periods? &
+All scenarios; tests the assumptions behind them \\
+Futures and monitoring &
+Which signposts show which pathway is unfolding? How do affected groups
+judge the scenarios? &
+All scenarios; keeps the analysis up to date \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Implications for technical research}
+
+The futures also change priorities within technical research. Work on
+reliability and latency remains essential, but its goals can be aligned with
+the preferable future:
+
+\begin{itemize}
+  \item \textbf{Fail-safe and local fallback}: systems that stop safely, hand
+        control to a local person, or continue autonomously when the
+        connection is lost.
+  \item \textbf{Prediction for long distances}: techniques that hide delay,
+        so that expertise can reach distant regions and not only nearby
+        cities~\cite{schulz2024}.
+  \item \textbf{Affordable and energy-efficient solutions}: devices and
+        networks that poorer regions can afford to build and run.
+  \item \textbf{Privacy by design}: haptic codecs and protocols that protect
+        bodily data from the start.
+  \item \textbf{Open and interoperable systems}: standards and architectures
+        that avoid dependence on single vendors or platforms.
+\end{itemize}
+
+\subsection{How research should be done}
+
+The scenarios show that the future of the Tactile Internet depends on choices
+that are not only technical. Research should therefore change not only its
+topics but also its methods. The framework of responsible innovation offers a
+useful guide, with four dimensions: anticipation, reflexivity, inclusion and
+responsiveness~\cite{stilgoe2013}. Applied here, this means:
+
+\begin{itemize}
+  \item \textbf{Anticipation}: exploring consequences and futures, as this
+        report does, as a routine part of research projects.
+  \item \textbf{Reflexivity}: researchers and funders reflecting on whose
+        interests their work serves; today, industry is studied far more than
+        patients or poor regions.
+  \item \textbf{Inclusion}: involving workers, patients, clinicians,
+        regulators and affected communities, not only engineers and companies,
+        through interdisciplinary teams and participatory methods.
+  \item \textbf{Responsiveness}: adjusting research directions as signposts
+        reveal which pathway is unfolding.
+\end{itemize}
+
+Funders have a particular role. Public funding supports most of the
+research in the citation analysis (295 of 489 records name a funder), so
+funders can shift priorities: by requiring societal impact assessment in
+Tactile Internet projects, funding interdisciplinary work on labour, law and
+access, and supporting field trials in hospitals, rural areas and with
+affected groups.
+
+% ---------------------------------------------------------------------------
+\section{Conclusion}
+
+The Tactile Internet could change society in ways comparable to the Internet,
+by making skills, action and touch independent of place. Its potential
+benefits are real: wider access to expertise, safer work and new support for
+people who cannot travel. But the same capability brings risks to safety,
+privacy and work; unintended consequences such as telemigration, the loss of
+local skills, surveillance and rebound effects; and new dependencies on
+networks, vendors, platforms, AI models and energy. The technical literature
+describes the benefits in detail and says little about the rest.
+
+The five scenarios show that the outcome is open. If current trends continue,
+the Tactile Internet is likely to remain a niche technology or to become a
+premium service that widens existing gaps. If robots advance quickly under
+weak governance, it could become part of a future in which a few platforms
+control physical work. The preferable future, in which remote skills
+strengthen local professionals and reach those who need them, is plausible
+but not probable. Reaching it depends on business models that justify
+investment, on keeping humans in charge where it matters, and above all on
+inclusive governance: common rules, protection of bodily data, broad access
+and support for affected workers. Making these choices early, while the
+technology is still taking shape, is as important for the future of the
+Tactile Internet as solving its technical problems.
+
+\bibliographystyle{IEEEtran}
+\bibliography{societal}
+
+\end{document}

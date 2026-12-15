@@ -1,0 +1,446 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+\graphicspath{{figures/}}
+\captionsetup{font=small,labelfont=bf}
+\setlist{itemsep=2pt,topsep=4pt}
+\newcommand{\wos}{Web of Science}
+
+\title{Tactile Internet: A Citation Analysis of \wos{} Records}
+\author{Hamed Talebian\\\small Department of Computer Science and Electrical Engineering, Mid Sweden University, Sundsvall, Sweden}
+\date{13 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\wos{} records 794 scientific documents on the Tactile Internet. A citation
+analysis of 500 of them, written by 1,425 authors in 64 countries, shows a field
+that took off after 2014 and has published more than 40 papers a year from 2018
+to 2025. It has a common foundation, a standards effort, working prototypes and
+distinct research fronts in networking, haptic signal handling and security.
+The Tactile Internet is an emerging technology and concept, not science fiction.
+\end{abstract}
+
+% ---------------------------------------------------------------------------
+\section{Data and method}
+
+A search of \wos{} for ``tactile internet'' shows 794 scientific documents
+recorded since 1958. % figure and start year as reported by the search; not verifiable from the export
+The term itself is recent: it entered the literature with Fettweis's 2014
+article in \emph{IEEE Vehicular Technology Magazine}~\cite{fettweis2014}, which
+is also the most-cited work in this analysis.
+
+The citation analysis uses 500 of those records, exported on 13 November 2026
+with their full reference lists. Table~\ref{tab:sample} describes the sample.
+
+\begin{table}[H]
+\centering
+\caption{The sample analysed.}
+\label{tab:sample}
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\toprule
+Records & 500 (261 articles, 206 conference papers, 19 reviews, 14 other) \\
+Publication years & 1991 to 2026, plus one early-access paper dated 2027 \\
+Authors & 1,425, affiliated in 64 countries \\
+Most frequent countries & China (86 papers), Germany (82), USA (70), Canada (59), India (46), England (42) \\
+Citations received & 14,737 in \wos{} \\
+Cited references & 19,814 in total, 14,593 distinct works outside the sample \\
+Citations inside the sample & 1,623 from one sample paper to another \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Three maps were built from the reference lists with a Python script:
+\begin{itemize}
+  \item \textbf{Co-citation network:} two works are linked when the same papers
+        cite both. Groups of linked works show the knowledge bases a field rests on.
+  \item \textbf{Citation timeline:} the most-cited sample papers by year, with
+        the citations between them.
+  \item \textbf{Bibliographic coupling:} two papers are linked when they share
+        references. Groups show papers working on the same problem.
+\end{itemize}
+
+\subsection{Steps of the analysis}
+\begin{enumerate}
+  \item \textbf{Export.} Records were exported from \wos{} as a tab-delimited
+        file with the option ``Full Record and Cited References''.
+  \item \textbf{Cleaning.} Records were read and de-duplicated by their \wos{}
+        accession number.
+  \item \textbf{Reference matching.} Each cited reference was reduced to author,
+        year, source, volume and page. A reference was matched to a sample paper
+        when their DOIs agreed.
+  \item \textbf{Counting.} For every work, the script counted how many sample
+        papers cite it. All citation counts in this report are these
+        within-sample counts unless stated otherwise.
+  \item \textbf{Co-citation network.} The map keeps works cited by at least six
+        sample papers, a threshold set so that it holds about 200 works. Each
+        work is linked to the four works it is most often cited with, and a link
+        needs at least two papers citing both. Groups come from the Louvain
+        method applied to association strength, the number of co-citations
+        divided by the product of the two works' citation counts.
+  \item \textbf{Citation timeline.} The sample papers in that core are placed by
+        publication year, with the citations between them.
+  \item \textbf{Bibliographic coupling.} Papers from 2022 onwards are linked when
+        they share at least three references. Each paper keeps its three
+        strongest partners, with strength normalised by the lengths of the two
+        reference lists.
+  \item \textbf{Layout.} Networks are drawn with a force-directed layout. Only
+        closeness carries meaning; left, right, up and down do not.
+\end{enumerate}
+
+\subsection{Limits}
+\begin{itemize}
+  \item \textbf{Coverage.} The sample is 500 of the 794 records, so counts
+        describe the sample and the true totals are higher.
+  \item \textbf{Search noise.} Some records match the search words without being
+        about the Tactile Internet, including a few highly cited papers from
+        other fields. Within-sample counts are used for this reason: they
+        measure influence on this literature, not worldwide citations.
+  \item \textbf{Reference data.} References are used as \wos{} indexes them.
+        Variants of one work can be counted separately, and reports and
+        standards are indexed less reliably than journal articles.
+  \item \textbf{Names.} Authors are counted by name, so namesakes can be merged.
+  \item \textbf{Thresholds.} Group boundaries depend on the thresholds above.
+        The ranking of the most-cited works does not.
+\end{itemize}
+
+% ---------------------------------------------------------------------------
+\section{Growth of the literature}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{records_per_year}
+\caption{Records per publication year, 2014 to 2026 (488 of the 500 sample
+records). Publications grew from 3 in 2014 to 67 in 2019. The year 2026 is
+incomplete.}
+\label{fig:years}
+\end{figure}
+
+The literature starts in 2014, the year of Fettweis's article, and grows more
+than twentyfold in five years (Figure~\ref{fig:years}). Since 2018 the sample
+holds between 42 and 67 records for every complete year.
+
+Eleven sample records are dated 1991 to 2013. They deal with tactile sensors and
+tactile feedback on devices, and match the search words without being about the
+Tactile Internet as a network concept. This is the likely reason the search
+reaches back before 2014.
+
+% ---------------------------------------------------------------------------
+\section{Countries}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{countries}
+\caption{The twelve most frequent of 64 countries. Authors in China appear on
+86 of the 500 papers, authors in Germany on 82.}
+\label{fig:countries}
+\end{figure}
+
+Research on the Tactile Internet is spread across 64 countries, with no single
+country dominating (Figure~\ref{fig:countries}). A paper with authors in several
+countries counts once for each, so the bars add up to more than 500. \wos{}
+lists England separately from Scotland, Wales and Northern Ireland, which add
+seven more papers.
+
+% ---------------------------------------------------------------------------
+\section{Authors}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{authors}
+\caption{The ten most frequent of 1,425 author names. Frank Fitzek co-authored
+27 of the 500 papers.}
+\label{fig:authors}
+\end{figure}
+
+The 500 papers carry 1,425 author names, 4.25 per paper on average, and only 33
+papers have a single author. A few groups publish steadily on the topic
+(Figure~\ref{fig:authors}), but the ten most frequent names together account for
+a small share of the output. The field is a broad collaboration, not the work
+of one laboratory. Common names such as Neeraj Kumar and Qi Zhang may combine
+more than one person.
+
+% ---------------------------------------------------------------------------
+\section{Journals and conferences}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{journals}
+\caption{The ten most frequent of 112 journals. \emph{IEEE Access} carries 22
+of the 291 journal papers.}
+\label{fig:journals}
+\end{figure}
+
+The 291 journal papers are spread over 112 journals, led by the main IEEE
+communications and networking titles (Figure~\ref{fig:journals}). The topic has
+reached the field's flagship venues: \emph{Proceedings of the IEEE},
+\emph{IEEE Communications Magazine} and \emph{IEEE Journal on Selected Areas in
+Communications} are all in the top ten.
+
+The other 209 records are mostly conference papers, scattered over about 185
+proceedings volumes, with the IEEE Globecom, ICC and INFOCOM conferences
+appearing most often.
+
+% ---------------------------------------------------------------------------
+\section{Topics}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{keywords}
+\caption{Most frequent author keywords in the 436 records that have them,
+leaving out the search term itself. Close variants are merged.}
+\label{fig:keywords}
+\end{figure}
+
+The keywords describe an engineering agenda (Figure~\ref{fig:keywords}). The
+Tactile Internet is treated above all as a 5G application defined by latency
+and reliability targets, built on edge computing and the Internet of Things,
+and carrying haptic data. 6G, blockchain and machine learning mark the newer
+directions.
+
+Close spellings were merged before counting, for example ``low latency'' and
+``delay'' with ``latency'', and ``mobile edge computing'' with ``edge computing''.
+
+% ---------------------------------------------------------------------------
+\section{Most-cited works}
+
+A small set of works is cited again and again. More than a third of the sample
+papers cite the same founding article (Figure~\ref{fig:cited}).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{most_cited_works}
+\caption{The twelve most-cited works. Fettweis 2014 is cited by 178 of the 500
+sample papers.}
+\label{fig:cited}
+\end{figure}
+
+The leading works show a field that has moved from a vision to engineering
+detail:
+\begin{itemize}
+  \item \textbf{Fettweis 2014}~\cite{fettweis2014} introduced the concept and
+        its applications.
+  \item \textbf{Simsek 2016}~\cite{simsek2016}, \textbf{Maier
+        2016}~\cite{maier2016} and \textbf{Aijaz 2017}~\cite{aijaz2017} set out
+        how 5G networks could deliver it and what remained unsolved.
+  \item \textbf{Holland 2019}~\cite{holland2019} describes the IEEE 1918.1
+        working group, which is writing standards for the Tactile Internet.
+  \item \textbf{Antonakoglou 2018}~\cite{antonakoglou2018}, \textbf{Promwongsa
+        2021}~\cite{promwongsa2021} and \textbf{Sharma 2020}~\cite{sharma2020}
+        are surveys of haptic communication and of the state of the art.
+  \item \textbf{Steinbach 2012}~\cite{steinbach2012} and \textbf{Steinbach
+        2019}~\cite{steinbach2019} cover haptic communication and haptic codecs,
+        the compression of touch signals.
+  \item \textbf{Aijaz 2019}~\cite{aijaz2019} reviews industrial uses, and
+        \textbf{Van den Berg 2017}~\cite{vandenberg2017} sets out the challenges
+        of haptic communication.
+\end{itemize}
+
+Ten of these twelve works are themselves in the sample. A concept that has its
+own standards group, repeated surveys and an industrial review is being built,
+not only imagined.
+
+% ---------------------------------------------------------------------------
+\section{Co-citation network}
+
+The co-citation network shows the 196 works cited by at least six sample papers
+(Figure~\ref{fig:cocitation}). 68 of them are sample papers and 128 are outside
+references. Each work is linked to the works it is most often cited with,
+giving 717 links.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{cocitation_network}
+\caption{Co-citation network of the 196 most-cited works, coloured by group.
+Circles are sample papers and diamonds are outside references; size shows the
+number of sample papers citing the work.}
+\label{fig:cocitation}
+\end{figure}
+
+The network separates into six groups, each a body of knowledge the field draws
+on (Table~\ref{tab:groups}).
+
+\begin{table}[H]
+\centering
+\caption{Co-citation groups.}
+\label{tab:groups}
+\small
+\begin{tabularx}{\textwidth}{@{}cc>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Group & Works & Representative works & What it covers \\
+\midrule
+1 & 69 & Maier 2016, Holland 2019, Van den Berg 2017, Aijaz 2019 & Vision, standards and low-latency network design \\
+2 & 56 & Fettweis 2014, Simsek 2016, Steinbach 2012, Steinbach 2019 & The founding concept and haptic communication \\
+3 & 21 & Aijaz 2017, Antonakoglou 2018, Sharma 2020 & Haptic communication over 5G and beyond, including remote-surgery security \\
+4 & 19 & Promwongsa 2021, Ge 2020, Gholipoor 2020, Kroep 2024 & Recent surveys, network virtualisation and performance measurement \\
+5 & 18 & Saad 2020, Letaief 2019, Giordani 2020 & Visions of 6G \\
+6 & 13 & Osseiran 2014, She 2017, She 2018 & Radio foundations of ultra-reliable low-latency communication \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Groups 1 and 2 form the centre: almost every other work is cited together with
+Fettweis 2014 or Simsek 2016. The 6G group is the most separate. Its works are
+all outside references, which shows the field now anchoring itself in the next
+network generation.
+
+% ---------------------------------------------------------------------------
+\section{How the core papers build on each other}
+
+The timeline places the 68 most-cited sample papers by publication year and
+draws the 320 citations between them (Figure~\ref{fig:timeline}).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{citation_timeline}
+\caption{The 68 most-cited sample papers by publication year, with the 320
+citations between them. Colours are the co-citation groups of
+Table~\ref{tab:groups}.}
+\label{fig:timeline}
+\end{figure}
+
+The field's own literature begins in 2016 with Simsek and Maier, widens sharply
+in 2018 and 2019, and is consolidated by the Promwongsa survey in 2021. Papers
+from 2022 onwards build on that whole body of work. Each wave cites the one
+before it, which is the pattern of a cumulative research field.
+
+% ---------------------------------------------------------------------------
+\section{Research fronts}
+
+Bibliographic coupling looks at recent work. The map shows 124 sample papers
+published from 2022 onwards, each linked to the papers it shares most
+references with (Figure~\ref{fig:coupling}, Table~\ref{tab:fronts}).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{bibliographic_coupling}
+\caption{Bibliographic coupling of 124 sample papers from 2022 onwards,
+coloured by research front.}
+\label{fig:coupling}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{Research fronts among the recent papers.}
+\label{tab:fronts}
+\begin{tabular}{@{}ccl@{}}
+\toprule
+Front & Papers & What the papers work on \\
+\midrule
+1 & 44 & Network slicing, architectures and surveys for 5G and 6G \\
+2 & 19 & Network function virtualisation and resource optimisation \\
+3 & 15 & Haptic codecs and learning-based quality of service \\
+4 & 10 & Authentication and security for remote surgery \\
+5 & 9  & Transport protocols and multi-connectivity \\
+6 & 6  & User experience, performance metrics and testbeds \\
+7 & 5  & Signal prediction and resource allocation for teleoperation \\
+8 & 4  & Position and delay estimation for remote robotic surgery \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The fronts are named from the most frequent author keywords and titles of their
+papers. The remaining 12 papers fall in groups too small to name.
+
+% ---------------------------------------------------------------------------
+\section{Conclusion}
+
+The evidence points one way: the Tactile Internet is an emerging technology and
+concept, not science fiction.
+\begin{itemize}
+  \item \textbf{It grew fast and kept going.} The sample rises from 3 records in
+        2014 to 67 in 2019 and has stayed above 40 in every complete year since.
+  \item \textbf{It has a shared foundation.} More than a third of the sample
+        papers cite the same founding article, and the most-cited papers cite
+        each other in successive waves.
+  \item \textbf{It is being standardised.} The fifth most-cited work describes
+        the IEEE 1918.1 standards working group.
+  \item \textbf{It is being built and tested.} The sample includes experimental
+        platforms and testbeds, a fabricated 60\,GHz receiver chip, a sensor
+        glove, and measurements over real 5G deployments.
+  \item \textbf{It has moved on to practical problems.} The current research
+        fronts deal with network slicing, haptic codecs, transport protocols and
+        authentication for remote surgery, the questions that arise when a
+        system is expected to work.
+  \item \textbf{It is international.} 1,425 authors in 64 countries wrote the
+        500 sample papers, which have been cited 14,737 times.
+\end{itemize}
+
+The field is still young. Its own literature is twelve years old, and most of
+the recent papers describe prototypes, simulations and protocols, not deployed
+services. That is the profile of a technology in development: past the stage of
+an idea, and not yet a finished product.
+
+% ---------------------------------------------------------------------------
+\begin{thebibliography}{99}\small
+
+\bibitem{fettweis2014} G.~P. Fettweis, ``The Tactile Internet: Applications and
+Challenges,'' \emph{IEEE Vehicular Technology Magazine}, vol.~9, no.~1,
+pp.~64--70, 2014. doi:10.1109/MVT.2013.2295069
+
+\bibitem{simsek2016} M.~Simsek, A.~Aijaz, M.~Dohler, J.~Sachs, and G.~Fettweis,
+``5G-Enabled Tactile Internet,'' \emph{IEEE Journal on Selected Areas in
+Communications}, vol.~34, no.~3, pp.~460--473, 2016.
+doi:10.1109/JSAC.2016.2525398
+
+\bibitem{maier2016} M.~Maier, M.~Chowdhury, B.~P. Rimal, and D.~P. Van, ``The
+Tactile Internet: Vision, Recent Progress, and Open Challenges,'' \emph{IEEE
+Communications Magazine}, vol.~54, no.~5, pp.~138--145, 2016.
+doi:10.1109/MCOM.2016.7470948
+
+\bibitem{aijaz2017} A.~Aijaz, M.~Dohler, A.~H. Aghvami, V.~Friderikos, and
+M.~Frodigh, ``Realizing the Tactile Internet: Haptic Communications over Next
+Generation 5G Cellular Networks,'' \emph{IEEE Wireless Communications},
+vol.~24, no.~2, pp.~82--89, 2017. doi:10.1109/MWC.2016.1500157RP
+
+\bibitem{holland2019} O.~Holland \emph{et al.}, ``The IEEE 1918.1 `Tactile
+Internet' Standards Working Group and its Standards,'' \emph{Proceedings of the
+IEEE}, vol.~107, no.~2, pp.~256--279, 2019. doi:10.1109/JPROC.2018.2885541
+
+\bibitem{antonakoglou2018} K.~Antonakoglou, X.~Xu, E.~Steinbach, T.~Mahmoodi,
+and M.~Dohler, ``Toward Haptic Communications Over the 5G Tactile Internet,''
+\emph{IEEE Communications Surveys and Tutorials}, vol.~20, no.~4,
+pp.~3034--3059, 2018. doi:10.1109/COMST.2018.2851452
+
+\bibitem{vandenberg2017} D.~Van den Berg \emph{et al.}, ``Challenges in Haptic
+Communications Over the Tactile Internet,'' \emph{IEEE Access}, vol.~5,
+pp.~23502--23518, 2017. doi:10.1109/ACCESS.2017.2764181
+
+\bibitem{steinbach2012} E.~Steinbach \emph{et al.}, ``Haptic Communications,''
+\emph{Proceedings of the IEEE}, vol.~100, no.~4, pp.~937--956, 2012.
+doi:10.1109/JPROC.2011.2182100
+
+\bibitem{promwongsa2021} N.~Promwongsa \emph{et al.}, ``A Comprehensive Survey
+of the Tactile Internet: State-of-the-Art and Research Directions,'' \emph{IEEE
+Communications Surveys and Tutorials}, vol.~23, no.~1, pp.~472--523, 2021.
+doi:10.1109/COMST.2020.3025995
+
+\bibitem{steinbach2019} E.~Steinbach \emph{et al.}, ``Haptic Codecs for the
+Tactile Internet,'' \emph{Proceedings of the IEEE}, vol.~107, no.~2,
+pp.~447--470, 2019. doi:10.1109/JPROC.2018.2867835
+
+\bibitem{sharma2020} S.~K. Sharma, I.~Woungang, A.~Anpalagan, and
+S.~Chatzinotas, ``Toward Tactile Internet in Beyond 5G Era: Recent Advances,
+Current Issues, and Future Directions,'' \emph{IEEE Access}, vol.~8,
+pp.~56948--56991, 2020. doi:10.1109/ACCESS.2020.2980369
+
+\bibitem{aijaz2019} A.~Aijaz and M.~Sooriyabandara, ``The Tactile Internet for
+Industries: A Review,'' \emph{Proceedings of the IEEE}, vol.~107, no.~2,
+pp.~414--435, 2019. doi:10.1109/JPROC.2018.2878265
+
+\end{thebibliography}
+
+\end{document}

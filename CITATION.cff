@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code or analysis, please cite it as below."
+title: "Tactile Internet bibliometrics: reference-graph analysis of Web of Science records"
+authors:
+  - family-names: Talebian
+    given-names: Hamed
+    affiliation: "Mid Sweden University"
+version: 1.0.0
+date-released: 2026-12-15
+license: MIT

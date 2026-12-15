@@ -1,0 +1,63 @@
+{
+  "sample": {
+    "records": 500,
+    "document_types": {
+      "article": 266,
+      "conference paper": 207,
+      "review": 19,
+      "other": 8
+    },
+    "first_year": 1991,
+    "last_year": 2027,
+    "authors": 1426,
+    "countries": 63,
+    "times_cited_wos": 14737,
+    "cited_references": 19835,
+    "distinct_outside_works": 14195,
+    "internal_citations": 1546
+  },
+  "cocitation": {
+    "works": 194,
+    "links": 712,
+    "sample_papers": 66,
+    "group_sizes": [
+      78,
+      33,
+      20,
+      17,
+      11,
+      11,
+      10,
+      5,
+      5,
+      4
+    ]
+  },
+  "timeline": {
+    "papers": 66,
+    "citations": 298
+  },
+  "coupling": {
+    "papers": 124,
+    "links": 244,
+    "front_sizes": [
+      47,
+      19,
+      17,
+      11,
+      9,
+      6,
+      5,
+      4,
+      3,
+      3
+    ]
+  },
+  "subset": {
+    "period": 488,
+    "industry": 112,
+    "teleoperation": 80,
+    "both": 20,
+    "selected": 172
+  }
+}

@@ -1,0 +1,173 @@
+ut,year,industry,teleoperation,title
+WOS:000219332800007,2015,True,False,Prototyping new concepts beyond 4G - The Fraunhofer Open5GCore
+WOS:000364594900003,2015,True,False,Low-loss dielectric ceramic materials and their properties
+WOS:000383742000013,2016,True,False,Constructive and Destructive Aspects of Adaptive Wormholes for the 5G Tactile Internet
+WOS:000386656300005,2016,False,True,5G and the Future of IoT And on its Hardware/Software Impact
+WOS:000389210700162,2016,True,False,A Tactile Internet Demonstration: 1ms Ultra Low Delay for Wireless Communications towards 5G
+WOS:000390839800035,2016,False,True,Low Latency Packet Transport Methods for Remote-controlled Devices in Multi-RAT Environments
+WOS:000391487700008,2016,True,False,Securing the Industrial-Tactile Internet of Things With Deterministic Silicon Photonics Switches
+WOS:000401431300079,2017,True,True,Business Case and Technology Analysis for 5G Low Latency Applications
+WOS:000403338200013,2017,False,True,Are Today's Video Communication Solutions Ready for the Tactile Internet?
+WOS:000404360000038,2017,False,True,Soft Resource Reservation for Low-Delayed Teleoperation Over Mobile Networks
+WOS:000412595800007,2017,True,False,Security and Privacy for a Green Internet of Things
+WOS:000415170700047,2017,False,True,Challenges in Haptic Communications Over the Tactile Internet
+WOS:000416519200003,2017,True,False,Embedded Electronic Systems for Tactile Data Processing
+WOS:000418174100031,2017,False,True,Collaborative Computing for Advanced Tactile Internet Human-to-Robot (H2R) Communications in Integrated FiWi Multirobot Infrastructures
+WOS:000425922900097,2017,True,False,Coordinated Multi-Cell Resource Allocation for 5G Ultra-Reliable Low Latency Communications
+WOS:000425922900122,2017,True,False,5G Case Study of Internet of Skills: Slicing the Human Senses
+WOS:000426991500070,2017,True,False,Strengthening Security and Privacy in an Ultra-Dense Green 5G Radio Access Network for the Industrial and Tactile Internet of Things
+WOS:000427031500156,2017,True,False,Latency-Aware Optimisation Framework for Cloudlet Placement
+WOS:000427738800010,2017,False,True,A Candidate Hardware and Software Reference Setup for Kinesthetic Codec Standardization
+WOS:000428054302088,2017,False,True,Towards Tactile Internet Capable E-health: A Delay Performance Study of Downlink-Dominated SmartBANs
+WOS:000428199300056,2017,True,False,Radio Resource Scheduling for Low-Latency Communications in LTE and beyond
+WOS:000432998800043,2018,False,True,Enriching Remote Control Applications with Fog Computing
+WOS:000442400700003,2018,True,True,The Tactile Internet: Automation or Augmentation of the Human?
+WOS:000445022200009,2018,True,False,Burstiness Aware Bandwidth Reservation for Uplink Transmission in Tactile Internet
+WOS:000448559400268,2018,True,False,5G Mobile Services and Scenarios: Challenges and Solutions
+WOS:000449334500198,2018,True,False,5G as Enabler for Industrie 4.0 Use Cases: Challenges and Concepts
+WOS:000449558600052,2018,True,False,Multi-access Edge Computing: A 5G Technology
+WOS:000451262800016,2018,False,True,Toward Haptic Communications Over the 5G Tactile Internet
+WOS:000451962400017,2018,True,False,Providing Low Latency Guarantees for Slicing-Ready 5G Systems via Two-Level MAC Scheduling
+WOS:000452177700003,2018,True,True,Burstiness-Aware Bandwidth Reservation for Ultra-Reliable and Low-Latency Communications in Tactile Internet
+WOS:000454756300102,2018,True,False,Timing Quality Certification for New Generation Networks with Internet of Everything (IoE) Implementation
+WOS:000455029500239,2017,True,False,Comparing Different Types of Flexibility when Solving the RSA Problem in EONs
+WOS:000455214800060,2018,False,True,Key solutions for light limitations - Toward Tactile Internet system realization
+WOS:000455759800059,2019,True,False,"The Internet of Things: Definition, Tactile-Oriented Vision, Challenges and Future Research Directions"
+WOS:000457272700069,2018,True,False,Industrial Internet of things over tactile Internet in the context of intelligent manufacturing
+WOS:000458916300056,2018,True,False,Enabling Virtual Reality for the Tactile Internet: Hurdles and Opportunities
+WOS:000459534200022,2019,True,False,Toward Real-Time Control in Future Wireless Networks: Communication-Control Co-Design
+WOS:000460669300005,2019,True,False,5G-Based Systems Design for Tactile Internet
+WOS:000460669300006,2019,True,True,Adaptive 5G Low-Latency Communication for Tactile Internet Services
+WOS:000460669300008,2019,False,True,Leveraging Tactile Internet Cognizance and Operation via IoT and Edge Technologies
+WOS:000460669300009,2019,False,True,Ultrareliable and Low-Latency Communication Techniques for Tactile Internet Services
+WOS:000460669300011,2019,True,True,The Tactile Internet for Industries: A Review
+WOS:000460669300013,2019,False,True,Haptic Codecs for the Tactile Internet
+WOS:000460669300014,2019,True,True,Tactile Robots as a Central Embodiment of the Tactile Internet
+WOS:000461059500024,2018,True,False,Diversity in Direct Mobile-to-Mobile Communication Systems: An Experimental Approach
+WOS:000464155800001,2019,False,True,Model Mediation to Overcome Light Limitations-Toward a Secure Tactile Internet System
+WOS:000467084400052,2019,True,False,5G-Based User-Centric Sensing at C-Band
+WOS:000467084400057,2019,True,False,Fog Computing for 5G Tactile Industrial Internet of Things: QoE-Aware Resource Allocation Model
+WOS:000467084400058,2019,True,False,Access Control and Resource Allocation for M2M Communications in Industrial Automation
+WOS:000470959600035,2019,True,False,5G Distributed Timing Topology Modeling
+WOS:000475993700017,2019,True,False,BEST: Blockchain-based secure energy trading in SDN-enabled intelligent transportation system
+WOS:000476026400001,2019,True,False,Tactile internet and its applications in 5G era: A comprehensive review
+WOS:000482599400011,2019,True,False,TACTILE INTERNET FOR AUTONOMOUS VEHICLES: LATENCY AND RELIABILITY ANALYSIS
+WOS:000502781000039,2019,False,True,Delay-Constrained Teleoperation Task Scheduling and Assignment for HumanMachine Hybrid Activities Over FiWi Enhanced Networks
+WOS:000505574300004,2019,False,True,"Tactile-Internet-Based Telesurgery System for Healthcare 4.0: An Architecture, Research Challenges, and Future Directions"
+WOS:000510903200041,2020,True,False,NFV-Enabled Experimental Platform for 5G Tactile Internet Support in Industrial Environments
+WOS:000517696900001,2020,True,False,Network Management 2030: Operations and Control of Network 2030 Services
+WOS:000519588700036,2020,True,False,DeSVig: Decentralized Swift Vigilance Against Adversarial Attacks in Industrial Artificial Intelligence Systems
+WOS:000520659900002,2020,False,True,FlexNGIA: A Flexible Internet Architecture for the Next-Generation Tactile Internet
+WOS:000527411700093,2020,False,True,"Toward Tactile Internet in Beyond 5G Era: Recent Advances, Current Issues, and Future Directions"
+WOS:000537110500192,2020,True,True,Proposal of Takagi-Sugeno Fuzzy-PI Controller Hardware
+WOS:000537737900046,2019,True,False,Ensuring the Security and Performances in Tactile Internet using Physical Unclonable Functions
+WOS:000548817900042,2020,True,True,5G NFV-Based Tactile Internet for Mission-Critical IoT Services
+WOS:000564643200001,2020,True,False,"6G: A survey on technologies, scenarios, challenges, and the related issues"
+WOS:000590444900001,2020,True,False,A Review of Recent Advances in Automated Guided Vehicle Technologies: Integration Challenges and Research Areas for 5G-Based Smart Manufacturing Applications
+WOS:000591303900046,2020,True,False,Leveraging Intelligent Computation Offloading with Fog/Edge Computing for Tactile Internet: Advantages and Limitations
+WOS:000593830400044,2020,True,False,A Blockchain-based Framework for Drone-Mounted Base Stations in Tactile Internet Environment
+WOS:000606970301074,2020,True,False,Secure Authentication and Key Agreement Protocol for Tactile Internet-based Tele-Surgery Ecosystem
+WOS:000619297000001,2021,True,False,Introduction of a 5G-Enabled Architecture for the Realization of Industry 4.0 Use Cases
+WOS:000620945800196,2020,False,True,Setting the Yardstick: A Quantitative Metric for Effectively Measuring Tactile Internet
+WOS:000631089200017,2021,True,False,A Comprehensive Survey of the Tactile Internet: State-of-the-Art and Research Directions
+WOS:000631491700182,2020,False,True,The OVGU Haptic Communication Testbed (OVGU-HC)
+WOS:000632926800001,2021,False,True,A lightweight mutual authentication and key agreement protocol for remote surgery application in Tactile Internet environment
+WOS:000637318500003,2021,True,False,The significance of the Tactile Internet and 5G for digital agriculture
+WOS:000652044700001,2021,True,False,"Internet of Things 2.0: Concepts, Applications, and Future Directions"
+WOS:000654394000001,2021,True,False,5G-Enabled Tactile Internet Resource Provision via Software-Defined Optical Access Networks (SDOANs)
+WOS:000658850600007,2019,True,False,A Latency-Optimized Hash-Based Digital Signature Accelerator for the Tactile Internet
+WOS:000668563500109,2021,True,False,Reliable Control for Robotics - Hardware Resilience Powered by Software
+WOS:000688521300038,2021,True,True,The Way of the DAO: Toward Decentralizing the Tactile Internet
+WOS:000694190900001,2021,True,False,"A Survey of the Tactile Internet: Design Issues and Challenges, Applications, and Future Directions"
+WOS:000701532600018,2021,True,False,6G as if People Mattered: From Industry 4.0 toward Society 5.0
+WOS:000703365700007,2021,True,False,An Incentive-based Mechanism for Volunteer Computing Using Blockchain
+WOS:000719386001161,2021,False,True,A Remote Surgery Use Case for the IEEE P1918.1 Tactile Internet Standard
+WOS:000729423500001,2022,True,False,"A review on tactile IoT: Architecture, requirements, prospects, and future directions"
+WOS:000730460400001,2021,True,True,Conceptualisation of Human-on-the-Loop Haptic Teleoperation With Fully Autonomous Self-Driving Vehicles in the Urban Environment
+WOS:000732273900001,2022,False,True,TCPSbed: A Modular Testbed for Tactile Internet-Based Cyber-Physical Systems
+WOS:000737375300001,2021,True,True,IoTactileSim: A Virtual Testbed for Tactile Industrial Internet of Things Services
+WOS:000737558600001,2021,True,False,"Smart Manufacturing and Tactile Internet Based on 5G in Industry 4.0: Challenges, Applications and New Trends"
+WOS:000742723300026,2021,True,False,"Intelligent Communications for Tactile Internet in 6G: Requirements, Technologies, and Challenges"
+WOS:000754250700022,2022,True,False,Design of Edge Computing for 5G-Enabled Tactile Internet-Based Industrial Applications
+WOS:000766703600023,2022,True,False,Applications of 5G and 6G in Smart Health Services
+WOS:000796952700046,2021,True,False,Efficient Integration of XR with Haptic Feedback and 5G Networks
+WOS:000803118600014,2022,True,False,VaCoChain: Blockchain-Based 5G-Assisted UAV Vaccine Distribution Scheme for Future Pandemics
+WOS:000815113902170,2022,True,False,A Finger-worn Epidermal Antenna for Pressure Sensing
+WOS:000828108100018,2021,False,True,Trace-Driven Haptic Traffic Characterization for Tactile Internet Performance Evaluation
+WOS:000842472900001,2022,False,True,QoS Provisioning: Key Drivers and Enablers Toward the Tactile Internet in Beyond 5G Era
+WOS:000848080400059,2022,True,False,Tactile Internet in Future Industrial Automation Applications
+WOS:000849966100007,2021,True,True,Low Latency Haptic Feedback for Battery Powered HCI for the Tactile Internet
+WOS:000851572700097,2022,False,True,Implementation and evaluation of the Multi-connection Tactile Internet Protocol and API
+WOS:000851578700005,2022,False,True,Blind Spots of Objective Measures: Exploiting Imperceivable Errors for Immersive Tactile Internet
+WOS:000864709903134,2022,False,True,Fire-Fighting Drones: A Use Case for Tactile Internet
+WOS:000864709904132,2022,False,True,Fire-Fighting Drones: A Use Case for Tactile Internet
+WOS:000873485800001,2022,True,True,Reinforcement Learning-Aided Edge Intelligence Framework for Delay-Sensitive Industrial Applications
+WOS:000873533900001,2022,False,True,FPGA Applied to Latency Reduction for the Tactile Internet
+WOS:000881502600011,2022,True,True,Joint wireless resource allocation and service function chaining scheduling for Tactile Internet
+WOS:000906217400001,2022,True,False,Task-Oriented Communication Design in Cyber-Physical Systems: A Survey on Theory and Applications
+WOS:000954153000001,2023,True,False,A Medical Image Visualization Technique Assisted with AI-Based Haptic Feedback for Robotic Surgery and Healthcare
+WOS:000966603100001,2023,True,False,Throughput Prediction Using Machine Learning in LTE and 5G Networks
+WOS:000976972800010,2022,True,False,Testbed
+WOS:000981938800029,2022,False,True,Implementation and Evaluation of Telehaptics over Long Term Evolution (4G) - Towards 5G Powered Telesurgery
+WOS:000991733300054,2023,False,True,ViTaLS-A Novel Link-Layer Scheduling Framework for Tactile Internet Over Wi-Fi
+WOS:000999625100001,2023,True,True,Performance Analysis of the Multi-connection Tactile Internet Protocol over 5G
+WOS:001001888100001,2023,True,False,System design and Optimization of Mobile Edge Computing in the NOMA Wireless Tactile Internet of Things Network
+WOS:001009838400015,2023,False,True,A Versatile Experimental Platform for Tactile Internet: Design Guidelines and Practical Implementation
+WOS:001011249700032,2022,True,True,Realizing the Tactile Internet through Intelligent Zero Touch Networks
+WOS:001013152300009,2023,True,True,An Emulation Framework for Haptic Data Transmission Using Real-Time Transport Protocol
+WOS:001033249200001,2023,False,True,Towards Enabling Haptic Communications over 6G: Issues and Challenges
+WOS:001048926000001,2023,True,False,Adaptive real-time reconfiguration gate scheduling scheme using time perceptive stream
+WOS:001065961800001,2023,True,False,Tactile IoT and 5G & beyond schemes as key enabling technologies for the future metaverse
+WOS:001068938900003,2023,True,False,Opportunities and Challenges of Tangible XR Applications for 5G Networks and Beyond
+WOS:001093694400001,2023,True,False,Evaluating MPTCP Congestion Control Algorithms: Implications for Streaming in Open Internet
+WOS:001102518000001,2023,True,True,Verification of a multi-connectivity protocol for Tactile Internet applications
+WOS:001117681000019,2023,False,True,TIM: A Novel Quality of Service Metric for Tactile Internet
+WOS:001167016100031,2024,False,True,ETVO: Effectively Measuring Tactile Internet With Experimental Validation
+WOS:001173880600001,2024,True,True,A provably secure and practical end-to-end authentication scheme for tactile Industrial Internet of Things
+WOS:001178133400004,2024,True,False,Networking Architecture and Key Supporting Technologies for Human Digital Twin in Personalized Healthcare: A Comprehensive Survey
+WOS:001229556600043,2024,True,False,Testbed
+WOS:001244896100305,2024,True,False,Threat Detection and Mitigation for Tactile Internet Driven Consumer IoT-Healthcare System
+WOS:001246574800038,2024,False,True,MDTW Metric: A Signal Matching Yardstick for Accurately Evaluating the Quality of Tactile Internet
+WOS:001278560700001,2024,True,False,TactiFlex: A Federated learning-enhanced in-content aware resource allocation flexible architecture for Tactile IoT in 6G networks
+WOS:001300418400029,2024,True,True,EdgeP4: In-Network Edge Intelligence for a Tactile Cyber-Physical System Testbed Across Cities
+WOS:001300418400056,2024,False,True,Closed-Loop Telerobotics over Software-Defined Radio based 5G Wireless Testbed
+WOS:001300418400073,2024,False,True,Lyapunov-Optimized 5G-Sliced Communications for Telerobotic Applications
+WOS:001307784000068,2021,True,False,Frontiers of Transdisciplinary Research in Tactile Internet with Human-in-the-Loop
+WOS:001307784000085,2021,False,True,Learning-Adaptive Deadband Sampling for Teleoperation-based Skill Transfer over the Tactile Internet
+WOS:001325002100001,2025,False,True,Enhancing the Force Transparency of the Energy-Reflection-Based Time-Domain Passivity Approach
+WOS:001361612200009,2024,True,False,Is AI a Trick or T(h)reat for Securing Programmable Data Planes?
+WOS:001369728005012,2024,False,True,Design Octree-Based Method to Improve Model-Mediated Teleoperation in Tactile Internet
+WOS:001421568600038,2025,True,False,Design and development of electrostatic brakes on the filament level
+WOS:001432490600053,2023,True,False,On the Limits of Lossy Compression for Human Activity Recognition in Sensor Networks
+WOS:001439565400014,2025,True,False,Federated Closed-Loop Learning for Cross-Modal Generation of Tactile Friction in Tactile Internet
+WOS:001440077200229,2020,True,False,Haptic Communication: Toward 5G Tactile Internet
+WOS:001444045200009,2020,False,True,HoIP Performance for Tactile Internet over 5G Networks: A Teleoperation Case Study
+WOS:001452361200001,2025,True,False,"Enabling Tactile Internet via 6G: Application Characteristics, Requirements, and Design Considerations"
+WOS:001483972200331,2021,True,False,"Smart Manufacturing and Tactile Internet Powered by 5G: Investigation of Current Developments, Challenges, and Future Trends"
+WOS:001517021500014,2025,False,True,Closed-Loop Manual Control With Tactile or Visual Feedback Under Wireless Link Impairments
+WOS:001521725100001,2025,True,False,A Novel Clustered Distributed Federated Learning Architecture for Tactile Internet of Things Applications in 6G Environment
+WOS:001547166800007,2020,True,False,Ontology Based Framework for Tactile Internet Applications
+WOS:001550832200040,2025,True,False,Distributed Adaptive Coding Optimization for IoT Using Fulcrum Code and Model-Agnostic Meta-Learning (MAML) in Ultra-Low Latency Environments
+WOS:001567366500040,2025,False,True,Performance Profiling of Diverse Tactile Internet Applications over Different 5G Deployments
+WOS:001578965100007,2024,True,False,Tactile Internet: A Next Gen IoT Technology
+WOS:001592838800031,2025,False,True,AI-Enabled Offloading for Sub-Millisecond Processing in Haptic Deadband Encoders
+WOS:001608970500050,2025,False,True,Utilizing Operator Intent for Haptic Teleoperation Under High Latencies
+WOS:001616157900023,2025,True,False,"A Comprehensive Survey on MEC Enabled Tactile Internet: Applications, Challenges, and Efficient Resource Handling"
+WOS:001624417900001,2025,True,False,"MEC and SDN Enabling Technologies, Design Challenges, and Future Directions of Tactile Internet and Immersive Communications"
+WOS:001638043500006,2025,False,True,An Analytical Framework for Latency-Reliability Optimization in Real-Time Wireless Systems
+WOS:001638933200017,2025,False,True,"The Haptic Tele-Operation System for Tactile Internet: Architecture, Challenges, and Implementation"
+WOS:001643480500001,2026,True,False,Toward a Secure Zero-Touch Tactile Internet: Challenges and Opportunities
+WOS:001669243400006,2026,False,True,A Multiobjective Bayesian Approach for Optimizing E2E Performance of NFV-Based Tactile Internet With Subjective-Objective Evaluation
+WOS:001669271600018,2025,False,True,Latency-Reliability-Accuracy Optimization for Wireless Transmission of Sensory Data
+WOS:001680041200008,2026,False,True,Telerobotic surgery: a comprehensive two-decade evolution and the integration of emerging technologies
+WOS:001691138000001,2025,True,False,Scalable Tactile Sensing Skins: Wiring and Data Management
+WOS:001701279800575,2025,False,True,Deep Reinforcement Learning-based Video-Haptic Radio Resource Slicing in Tactile Internet
+WOS:001765116200004,2026,False,True,"Evaluation of MTIP, MPTCP, and MPQUIC for a Time-Sensitive Application"
+WOS:001782450900020,2025,False,True,A Hybrid Machine Learning Framework for Delay Predictions in Tactile Internet Applications
+WOS:001792782200009,2026,True,False,Modeling and Verification of Enhanced MTIP: Secure and Sleepy
+WOS:001810917600097,2025,False,True,Multi-Objective Bayesian Approach for Optimizing Subjective-Objective Performance of Tactile Internet
+WOS:001810917600156,2025,False,True,Delay Bound Relaxation with Deep Learning-based Haptic Estimation for Tactile Internet
+WOS:001827229700001,2026,True,False,BUS-health: Blockchain and UAV-integrated smart medical supplies
+WOS:001828092400082,2025,False,True,SIGNAL PREDICTION FOR LOSS MITIGATION IN TACTILE INTERNET: A LEADER-FOLLOWER GAME-THEORETIC APPROACH
+WOS:001882306600446,2026,False,True,Discrete Mode Decomposition Meets Shapley Value: Robust Signal Prediction in Tactile Internet
+WOS:001906413100020,2026,True,False,Towards the Tactile Internet: Feature Similarity-Driven Virtualized MEC Slicing

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tactile-biblio"
+version = "1.0.0"
+description = "Citation analysis of Web of Science exports: co-citation, bibliographic coupling and keyword matching (Tactile Internet case study)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Hamed Talebian"}]
+dependencies = [
+  "networkx>=3.2",
+  "matplotlib>=3.8",
+  "pyyaml>=6.0",
+  "adjustText>=1.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+tactile-biblio = "tactile_biblio.pipeline:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

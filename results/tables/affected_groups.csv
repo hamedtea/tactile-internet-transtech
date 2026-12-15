@@ -1,0 +1,12 @@
+group,records,share,position
+Manufacturers and industry,107,0.6221,benefit
+Drivers and mobile-machine operators,41,0.2384,mixed
+Trainees and skill transfer,31,0.1802,benefit
+Human operators (named explicitly),11,0.064,mixed
+Hazardous-site workers,5,0.0291,benefit
+Network operators and vendors,2,0.0116,benefit
+Rural and developing regions,4,0.0233,mixed
+Regulators and unions,3,0.0174,mixed
+Local technicians and plant workers,0,0.0,risk
+Workers facing remote competition,0,0.0,risk
+Small and medium-sized firms,0,0.0,mixed

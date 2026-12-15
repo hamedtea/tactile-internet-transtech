@@ -1,0 +1,90 @@
+# Word lists for keyword matching. Each entry is a list of regular expressions,
+# matched case-insensitively with word boundaries in title, author keywords,
+# Keywords Plus and abstract (fields TI, DE, ID, AB).
+#
+# Edit these lists to change the analysis; counts are approximate by design
+# (passing mentions are included, other wordings are missed).
+
+fields: [TI, DE, ID, AB]
+years: [2014, 2026]          # period for the industry / teleoperation subset
+
+subset:
+  industry:
+    - 'industr\w*'
+    - 'manufactur\w*'
+    - 'factor(y|ies)'
+    - 'production'
+  teleoperation:
+    - 'tele-?operat\w*'
+    - 'remote[- ]control\w*'
+    - 'remote[- ]operat\w*'
+    - 'remotely[- ](control\w*|operat\w*)'
+    - 'tele-?robot\w*'
+    - 'master–slave'          # en dash only, as in the published analysis
+    - 'leader[-–]follower'
+    - 'bilateral control\w*'
+
+# Topics counted within the subset (industrial_topics figure).
+topics:
+  "Testbeds, prototypes, experiments": ['testbeds?', 'prototyp\w*', 'experiment\w*', 'implementation', 'demonstrat\w*']
+  "Robots": ['robot\w*']
+  "Security and authentication": ['secur\w*', 'authenticat\w*', 'privacy', 'attack\w*']
+  "Edge computing": ['edge', 'mec', 'fog computing', 'edge cloud']
+  "Network slicing and virtualisation": ['slic\w*', 'virtuali[sz]\w*', 'nfv', 'sdn', 'software[- ]defined']
+  "URLLC": ['urllc', 'ultra[- ]reliable']
+  "Human operator in the loop": ['human[- ]in[- ]the[- ]loop', 'operators?', 'human[- ]operators?', 'human[- ]machine', 'h2m']
+  "Machine learning": ['machine learning', 'deep learning', 'neural network\w*', 'reinforcement learning', 'artificial intelligence']
+  "6G": ['6g', 'sixth generation', 'beyond 5g', 'b5g']
+  "Prediction": ['predict\w*', 'forecast\w*']
+  "Haptic codecs and compression": ['codecs?', 'compress\w*', 'perceptual coding', 'deadband']
+  "Digital twins": ['digital twins?']
+
+# Groups that may be affected (share of subset records that mention them).
+# position: assessment of the expected position (benefit / mixed / risk).
+groups:
+  "Manufacturers and industry":        {position: benefit, terms: ['industr\w*', 'manufactur\w*', 'factor(y|ies)']}
+  "Drivers and mobile-machine operators": {position: mixed, terms: ['driv(er|ers|ing)', 'vehicles?', 'drones?', 'uavs?', 'excavators?', 'cranes?']}
+  "Trainees and skill transfer":       {position: benefit, terms: ['train(ing|ee|ees)', 'skills?', 'education\w*', 'teach\w*']}
+  "Human operators (named explicitly)": {position: mixed, terms: ['human operators?', 'operator workload', 'the operator']}
+  "Hazardous-site workers":            {position: benefit, terms: ['hazard\w*', 'dangerous', 'nuclear', 'mining', 'disaster\w*']}
+  "Network operators and vendors":     {position: benefit, terms: ['network operators?', 'mobile operators?', 'telecom operators?', 'vendors?']}
+  "Rural and developing regions":      {position: mixed, terms: ['rural', 'developing (countries|regions)', 'remote areas?']}
+  "Regulators and unions":             {position: mixed, terms: ['regulat(or|ors|ion|ory)', 'unions?', 'policy makers?']}
+  "Local technicians and plant workers": {position: risk, terms: ['technicians?', 'plant workers?', 'local workers?']}
+  "Workers facing remote competition": {position: risk, terms: ['job loss\w*', 'offshor\w*', 'outsourc\w*', 'wages?']}
+  "Small and medium-sized firms":      {position: mixed, terms: ['smes?', 'small and medium']}
+
+# Research topics: attention (share of subset records) versus importance for the
+# preferable future. importance is the author's assessment on a 0-10 scale.
+research_topics:
+  "Latency":                         {category: Technical, importance: 1.2, terms: ['latenc\w*', 'delays?']}
+  "Reliability":                     {category: Technical, importance: 2.4, terms: ['reliab\w*']}
+  "Lab testbeds and simulation":     {category: Technical, importance: 2.8, terms: ['testbeds?', 'simulat\w*', 'emulat\w*']}
+  "Resource allocation, slicing":    {category: Technical, importance: 1.9, terms: ['resource allocation', 'slic\w*', 'scheduling']}
+  "Prediction and machine learning": {category: Technical, importance: 5.0, terms: ['predict\w*', 'machine learning', 'deep learning']}
+  "Standardisation":                 {category: Technical, importance: 4.0, terms: ['standard\w*', 'ieee 1918', 'p1918', '3gpp']}
+  "Energy use":                      {category: Technical, importance: 3.8, terms: ['energy']}
+  "Haptic devices":                  {category: Technical, importance: 2.9, terms: ['haptic devices?', 'haptic interfaces?', 'exoskeleton\w*', 'gloves?']}
+  "Security and privacy":            {category: Human and trust, importance: 7.2, terms: ['secur\w*', 'privacy', 'authenticat\w*']}
+  "Operator workload, human factors": {category: Human and trust, importance: 7.5, terms: ['workload', 'human factors', 'usability', 'cognitive load', 'fatigue', 'human operators?', 'operator performance', 'user stud(y|ies)']}
+  "Shared autonomy":                 {category: Human and trust, importance: 7.4, terms: ['shared (autonomy|control)', 'semi-autonom\w*', 'supervisory control']}
+  "Skill retention, augmentation":   {category: Human and trust, importance: 8.2, terms: ['skill (retention|transfer|loss)', 'de-?skill\w*', 'up-?skill\w*', 'augmentation of the human', 'human augmentation']}
+  "Business models and cost":        {category: Economic, importance: 6.5, terms: ['business models?', 'costs?', 'economic\w*', 'revenue']}
+  "Labour, jobs and wages":          {category: Societal and governance, importance: 8.6, terms: ['labou?r market', 'jobs?', 'wages?', 'employment']}
+  "Regulation, liability, ethics":   {category: Societal and governance, importance: 7.8, terms: ['regulat\w*', 'liabilit\w*', 'ethic\w*', 'legal']}
+  "Resilience and dependencies":     {category: Societal and governance, importance: 6.0, terms: ['resilien\w*', 'dependenc(y|ies) on', 'fail-?over']}
+  "Safety and fail-safe behaviour":  {category: Technical, importance: 9.0, terms: ['fail-?safe', 'safety']}
+  "Field trials in real plants":     {category: Technical, importance: 5.1, terms: ['field (trial|test)s?', 'real[- ]world (deployment|trial)s?', 'industrial deployment']}
+
+# Names for the groups found by the networks (largest first). Names are an
+# interpretation of each group's keywords and titles; check them after a re-run.
+group_names:
+  coupling:
+    - Network slicing, 5G and 6G
+    - Network function virtualisation
+    - AI, AR and haptic communication
+    - Authentication and security
+    - Codecs and federated learning
+    - User experience and QoS
+    - Multi-connectivity and transport
+    - Remote surgery state estimation

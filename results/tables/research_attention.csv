@@ -1,0 +1,19 @@
+topic,count,share,category,importance
+Latency,121,0.7035,Technical,1.2
+Reliability,70,0.407,Technical,2.4
+Lab testbeds and simulation,50,0.2907,Technical,2.8
+"Resource allocation, slicing",33,0.1919,Technical,1.9
+Prediction and machine learning,23,0.1337,Technical,5.0
+Standardisation,29,0.1686,Technical,4.0
+Energy use,12,0.0698,Technical,3.8
+Haptic devices,14,0.0814,Technical,2.9
+Security and privacy,38,0.2209,Human and trust,7.2
+"Operator workload, human factors",9,0.0523,Human and trust,7.5
+Shared autonomy,1,0.0058,Human and trust,7.4
+"Skill retention, augmentation",2,0.0116,Human and trust,8.2
+Business models and cost,16,0.093,Economic,6.5
+"Labour, jobs and wages",0,0.0,Societal and governance,8.6
+"Regulation, liability, ethics",2,0.0116,Societal and governance,7.8
+Resilience and dependencies,7,0.0407,Societal and governance,6.0
+Safety and fail-safe behaviour,7,0.0407,Technical,9.0
+Field trials in real plants,3,0.0174,Technical,5.1

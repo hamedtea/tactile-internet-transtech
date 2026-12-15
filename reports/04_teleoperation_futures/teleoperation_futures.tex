@@ -1,0 +1,740 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+\graphicspath{{figures/}}
+\captionsetup{font=small,labelfont=bf}
+\setlist{itemsep=2pt,topsep=4pt}
+\newcommand{\wos}{Web of Science}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\title{Futures of Remote Touch: Scenarios for Industrial Teleoperation over the Tactile Internet}
+\author{Hamed Talebian\thanks{Department of Computer Science and Electrical Engineering,
+        Mid Sweden University, Sundsvall, Sweden. firstname.lastname@miun.se}}
+\date{29 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The Tactile Internet could let operators control industrial robots and
+machines from a distance, with a sense of touch, over wireless networks. This
+report explores what this could mean for society by 2040, drawing on a citation
+analysis of 172 \wos{} records on industry or teleoperation. Teleoperation
+could take people out of dangerous work, reduce downtime and open industrial
+jobs to people who cannot travel. It could also expose manual industrial work
+to global wage competition, deskill local technicians, turn operators'
+movements into training data for the robots that replace them, and make
+production depend on networks, prediction models and a few vendors. A
+10$\times$ thought experiment, analysed separately for each operator's reach
+(about 100 to 1,000\,km) and for robots per operator (one to ten), shows that
+greater reach redistributes industrial work across space, while more robots per
+operator reduces the amount of human work; both amplify harms as well as
+benefits. Of five
+scenarios for 2040, current trends point toward a hazard niche or offshore
+operation centres. The desirable future, in which skilled operators
+work from near home and support local technicians who stay in charge, is
+plausible but depends on governance rather than on networks. The literature
+studies latency and reliability in detail, but no record addresses jobs or
+wages, and none addresses liability in industry. These questions, together
+with safe fallback and shared autonomy, are the research priorities.
+\end{abstract}
+
+% ---------------------------------------------------------------------------
+\section{Introduction}
+
+Industrial teleoperation has so far relied on dedicated cables and video
+feedback, and has been largely confined to nuclear, space, deep-sea and other
+hazardous work. Over the
+Tactile Internet, operators could control industrial robots and machines with
+touch and force feedback over wireless networks, across plants and
+sites~\cite{aijaz2019,sachs2019}, so that the network delivers skills rather
+than content~\cite{aijaz2017,dohler2017}.
+
+Industry is one of the areas where the Tactile Internet is closest to
+practice. Of 488 \wos{}
+records on the Tactile Internet from 2014 onwards, 172 deal with industry or
+teleoperation (Appendix~\ref{app:method}). Yet the literature is almost silent
+on what this would mean for society: none of the 172 records discusses jobs
+or wages, and the only one that mentions liability concerns surgery. This
+report addresses that gap with a horizon of 2040, in five steps.
+Part~\ref{part:analysis} identifies the technological change (Step~1), the
+system transformations (Step~2) and the societal consequences and their
+distribution (Step~3). Part~\ref{part:vision} asks what a tenfold improvement would change, explores
+alternative futures (Step~4) and derives research priorities (Step~5). Because evidence at the system and
+society levels is scarce, the analysis also draws on research on remote work,
+cyber security and responsible innovation, and should be read as an
+exploration, not a forecast.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{pathway_levels}
+\caption{Industrial teleoperation over the Tactile Internet, from technology
+to society and possible futures. The technical literature works almost
+entirely at the first two levels.}
+\label{fig:pathway}
+\end{figure}
+
+% ===========================================================================
+\part{Foundation and analysis}\label{part:analysis}
+
+% ---------------------------------------------------------------------------
+\section{Step 1: The technological change}\label{sec:techchange}
+
+\paragraph{State of the art.} The baseline standard IEEE 1918.1 and the haptic
+codec standard IEEE 1918.1.1 are published~\cite{ieee1918_1,ieee1918_1_1}. 5G
+networks have been adapted to low-latency industrial
+services~\cite{sachs2019,ge2020}, tactile robots can feel and react to
+contact~\cite{haddadin2019}, and AI-based prediction lets teleoperation
+tolerate more delay~\cite{kroep2025,kokkinis2025}. The main applications are
+remote operation at hazardous sites, remote maintenance, flexible production,
+contact-rich assembly and mobile machines~\cite{aijaz2019,lema2017}, but most
+exist only as testbeds and prototypes~\cite{islam2021,gnani2024,
+zhang2025haptop}.
+
+\paragraph{Research activity.} Since 2016, industry and teleoperation records
+have made up between 27\% and 47\% of the records each year, with at least
+40\% in 2021, 2022 and 2025 (Figure~\ref{fig:landscape}). Latency appears in 67\% of these records and
+reliability in 41\%; testbeds and simulation in 32\%, but trials in real
+plants in fewer than 5\%. 56\% name a funder and 22\% have a company
+co-author.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.8\textwidth]{industrial_per_year}
+\caption{Sample records per year, and those on industry or teleoperation
+(blue), with their share. 2026 is incomplete.}
+\label{fig:landscape}
+\end{figure}
+
+\paragraph{What is improving.} The core capability, acting on a remote machine
+with a sense of touch, is improving along three dimensions
+(Table~\ref{tab:tenxdims}).
+
+\begin{table}[H]
+\centering
+\caption{The improving capabilities.}
+\label{tab:tenxdims}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{@{}L{2.1cm}YY@{}}
+\toprule
+Dimension & Improvement & Main enabler \\
+\midrule
+More capable & Higher tolerated delay, so operators can work over longer
+distances; one operator supervising several robots & Prediction of operator intent and
+remote forces~\cite{kroep2025,schulz2024}; human--machine task
+sharing~\cite{ebrahimzadeh2019} \\
+More reliable & Fewer network and prediction failures, so remote operation
+can be certified for routine use & URLLC design~\cite{sachs2019,hou2018}, multi-path
+transport~\cite{rico2023}, safe fallback \\
+More accessible & Cheaper devices, tactile robots and private networks,
+within reach of small firms & Open
+standards~\cite{ieee1918_1,ieee1918_1_1}, slicing as a service~\cite{ge2020} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ---------------------------------------------------------------------------
+\section{Step 2: System transformations}\label{sec:system}
+
+\begin{itemize}
+  \item \textbf{Processes.} Operation, maintenance and quality control move
+        partly off site; experts are called in remotely, and robots handle
+        routine tasks while operators handle exceptions~\cite{aijaz2019,
+        ebrahimzadeh2019}.
+  \item \textbf{Infrastructures.} Private 5G/6G networks, edge computing and
+        long-distance links become parts of safety-critical control
+        loops~\cite{sachs2019,ge2020}.
+  \item \textbf{Organisations.} Plants keep fewer specialists on site and rely
+        on remote operation centres run in-house, by vendors or by service
+        providers, with new roles such as fleet supervisor.
+  \item \textbf{Markets.} Markets for remote operators, robots as a service and
+        operator data appear, and the labour market for operators widens from
+        a region to potentially a continent~\cite{baldwin2019}.
+\end{itemize}
+
+A few operation centres for hazardous sites change little. If remote operation
+becomes the normal way to run machines, it changes where industrial work is
+located and who can do it.
+
+% ---------------------------------------------------------------------------
+\section{Step 3: Societal consequences}\label{sec:consequences}
+
+Figure~\ref{fig:overview} summarises the consequences and
+Table~\ref{tab:levels} sorts them by level. The literature describes mainly
+the direct ones; the indirect and systemic ones decide how industrial work and
+regions change.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{teleop_consequences}
+\caption{Possible consequences of industrial teleoperation by around 2040.}
+\label{fig:overview}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{Consequences at three levels.}
+\label{tab:levels}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{@{}YYY@{}}
+\toprule
+Direct & Indirect & Systemic \\
+\midrule
+Fewer people in dangerous places; less downtime; less travel for experts;
+reconfigurable wireless production &
+Fewer skilled staff on site; remote operation centres; new skill profiles;
+investment in private networks; vendor and platform ties; monitoring of
+operators &
+Relocation of industrial work; wage competition across borders; regional gains
+and losses; new vocational training; new rules for liability, labour and data \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Benefits}
+
+Robots on site do dangerous work in mines, nuclear and chemical plants and
+offshore, while operators work from a safe place~\cite{aijaz2019,
+haddadin2019}. Experts reach broken machines without travelling, reducing
+downtime~\cite{lema2017}, and scarce skills reach plants that lack
+them~\cite{sachs2019}. Industrial jobs open up to people with physical
+disabilities, older workers and people who cannot relocate. Wireless control
+makes production easier to reconfigure~\cite{ge2020} and to keep running in
+crises.
+
+\subsection{Risks}
+
+\begin{itemize}
+  \item \textbf{Cyber-physical safety.} A forged, delayed or lost command can
+        damage equipment or injure people; authentication for the tactile
+        Industrial IoT is only emerging~\cite{guo2024}.
+  \item \textbf{Unstable control.} Delay and loss can destabilise the haptic
+        loop~\cite{vandenberg2017,steinbach2019}; prediction hides delay, but a
+        wrong prediction is a wrong movement~\cite{kroep2025}.
+  \item \textbf{Operator strain.} Fatigue, cognitive load and motion sickness;
+        only 10\% of the records address human factors.
+  \item \textbf{Unclear liability} between operator, plant, robot vendor and
+        network operator, as already seen in cross-border
+        telesurgery~\cite{elendu2025}.
+  \item \textbf{Global competition for manual work}, extending service
+        ``telemigration''~\cite{baldwin2019} to physical industrial work.
+  \item \textbf{Operator data} that can identify individuals~\cite{elsaddik2007}
+        and reveal fatigue or skill, enabling close monitoring.
+\end{itemize}
+
+\subsection{Unintended consequences and rebound effects}
+
+\begin{itemize}
+  \item \textbf{Deskilling.} Plants that rely on remote experts employ fewer
+        technicians, leaving no one on site to take over if the link fails.
+  \item \textbf{Operators train their replacements.} Recorded demonstrations
+        are training data for autonomous robots; whether teleoperation augments
+        or automates work is a design and policy choice~\cite{maier2018}.
+  \item \textbf{Weaker safety culture.} Fewer people on site notice hazards
+        later, and distant operators may judge risk differently.
+  \item \textbf{Concentration.} Operation hubs gather where networks and
+        operators are; no record mentions small and medium-sized firms.
+  \item \textbf{Rebound.} Cheaper remote operation may raise energy use
+        (networks, edge data centres, AI prediction), operating hours (shifts
+        across time zones) and data volumes, offsetting the savings from
+        avoided travel. Only 7\% of the records mention energy.
+\end{itemize}
+
+\subsection{New dependencies and resilience}
+
+Teleoperation exchanges old dependencies for new ones
+(Table~\ref{tab:deps}). A plant that replaces on-site skills with remote ones
+becomes more efficient but more brittle: it depends on single points such as a
+network link or an operation centre, and when these fail no one on site can
+take over. The EU already warns of dependency on high-risk network
+suppliers~\cite{nis2020toolbox,ec2023toolbox}. Only 4\% of the records address
+safe fallback.
+
+\begin{table}[H]
+\centering
+\caption{Dependencies reduced and introduced.}
+\label{tab:deps}
+\small
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{\textwidth}{@{}YY@{}}
+\toprule
+Reduced & Introduced \\
+\midrule
+Skilled staff living near the plant & Networks, edge clouds, long-distance links \\
+Travel by experts and service staff & Prediction models inside the control loop \\
+People in hazardous areas & Robot, device and network vendors and their chips \\
+Local labour market & Platforms and operators in other regions or countries \\
+Cabled fieldbuses & Cyber security capacity and software integrity \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ---------------------------------------------------------------------------
+\section{Distributional analysis}\label{sec:affected}
+
+Table~\ref{tab:dist} summarises who gains and who loses along four dimensions.
+Figure~\ref{fig:affected} shows that the research mentions industry in 62\% of
+the records but the human operator in only 13\%, and never mentions
+technicians, small firms, jobs or wages. The groups most likely to bear the
+costs are the least represented in the research.
+
+\begin{table}[H]
+\centering
+\caption{Distribution of gains and costs.}
+\label{tab:dist}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{@{}L{2.2cm}YY@{}}
+\toprule
+Dimension & Gains & Costs \\
+\midrule
+Economic & Manufacturers, network operators, robot vendors and platforms
+capture productivity gains~\cite{lema2017} & Small firms face investment
+barriers; operators' share depends on bargaining power and data ownership \\
+Social & Hazardous-site workers, people with disabilities and older workers gain
+safer work & Operators face monitoring and strain; technicians risk deskilling
+and displacement \\
+Environmental & Less travel; fewer people in polluted areas & Energy for
+networks and data centres; minerals and e-waste from devices and robots \\
+Geographical & Regions hosting operation hubs gain skilled jobs & Regions with
+only machines lose jobs; poorly connected regions are excluded \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{teleop_affected}
+\caption{Share of the 172 records that mention each group. Colours show the
+expected position of the group (assessment).}
+\label{fig:affected}
+\end{figure}
+
+% ===========================================================================
+\part{Vision and exploration}\label{part:vision}
+
+Part~\ref{part:analysis} showed what industrial teleoperation could do to
+work, regions and dependencies at today's level of capability. This part first
+asks what happens if that capability improves by an order of magnitude, then
+explores how different conditions could lead to different futures by 2040, and
+finally what these futures imply for research today.
+
+% ---------------------------------------------------------------------------
+\section{The 10\texorpdfstring{$\times$}{x} question: consequences of a tenfold improvement}\label{sec:tenx}
+
+This section considers two tenfold improvements in industrial teleoperation,
+both measured \emph{per human operator} (Figure~\ref{fig:tenx}): ten times
+greater \emph{reach}, which addresses the operational latency challenge, and ten
+times more \emph{robots per operator}. Because they change society in different
+ways, each is analysed separately and the two are then compared.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{tenx_reach}
+\caption{The two tenfold improvements. Distances are upper bounds from the
+speed of light in fibre; robots per operator is a hypothetical assumption.}
+\label{fig:tenx}
+\end{figure}
+
+% ...........................................................................
+\subsection{Tenfold reach: the operational latency challenge}\label{sec:tenx-reach}
+
+\paragraph{The improvement.} Light in fibre covers about 200\,km per
+millisecond, so a 1\,ms round trip limits an operator to machines within about
+100\,km. If prediction lets the control loop tolerate
+10\,ms~\cite{kroep2025,schulz2024}, reach grows to about 1,000\,km and the area
+in reach, with its plants and workers, about a hundredfold. This is a change in
+kind: at 100\,km teleoperation stays within one region; at 1,000\,km it crosses
+national borders, labour markets and legal systems.
+
+\paragraph{What becomes possible and what it transforms.} One remote operation
+centre could run machines in plants in several countries, experts could reach
+mines and offshore sites far from any city, and shifts could follow the sun
+across time zones. This would transform the \emph{geography of industrial
+work}, the \emph{labour market} for operators, which widens from a region to
+much of a continent, and \emph{accountability}, which is spread across
+jurisdictions.
+
+\begin{table}[H]
+\centering
+\caption{Societal consequences of tenfold reach.}
+\label{tab:tenx-reach}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{@{}L{3.1cm}Y@{}}
+\toprule
+Question & Answer \\
+\midrule
+Who benefits, and through which mechanisms? & Plants, through \emph{labour
+pooling} from a hundredfold larger area; skilled operators, through
+\emph{market extension}; remote and hazardous sites, through
+\emph{substitution of presence}; operation centres, through \emph{economies of
+scale}. Gains concentrate in large firms and hub regions. \\
+Who is disadvantaged, and at which level? & \emph{Individuals}: local operators
+compete with a far larger pool. \emph{Organisations}: small firms cannot afford
+centres or long-distance networks. \emph{Regions}: those that only host
+machines lose jobs to hub regions. \emph{Nations}: high-wage countries may lose
+manual work~\cite{baldwin2019}. \emph{Globally}: poorly connected regions fall
+further behind. \\
+New behaviours, practices or markets & Remote operation centres serving many
+plants, operators hired by the hour across borders, follow-the-sun shifts,
+remote maintenance contracts, cross-border certification and insurance. \\
+Can negative consequences scale 10$\times$? & Yes, some by more: wage
+competition grows with area (about 100$\times$); one breach or outage hits every
+plant a centre serves; at 10\,ms operators act more on predictions than on
+measurements; legal disputes span several jurisdictions. \\
+New dependencies & Long-distance and cross-border networks, edge clouds along
+the route, prediction models in the control loop, and operators abroad under
+other laws~\cite{ec2023toolbox}. \\
+Shaping conditions & Cross-border liability and labour law, certification of
+prediction-based control, public network access for peripheral regions, and
+competition policy for operation centres. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ...........................................................................
+\subsection{Tenfold robots per operator}\label{sec:tenx-robots}
+
+\paragraph{The improvement.} Teleoperation today means one operator per robot.
+If shared autonomy lets robots do routine work and call the operator only for
+exceptions, one operator could supervise up to ten robots. This ratio is
+hypothetical: no record in the sample reports it, and task-sharing
+research~\cite{ebrahimzadeh2019} shows only that such sharing is being studied.
+Unlike reach, this improvement does not change where work is done but how much
+human work each robot needs.
+
+\paragraph{What becomes possible and what it transforms.} One operator could run
+a cell of ten robots, plants could run night shifts with only remote exception
+handling, and small firms could operate robot fleets with few staff. This would
+transform the \emph{operator's role}, from doing the task to supervising
+robots that do it; the \emph{volume of industrial employment} per unit of
+output; \emph{skills and training}, which shift to supervision and exception
+handling; and \emph{accountability}, as robots act on their own between
+interventions~\cite{maier2018}.
+
+\begin{table}[H]
+\centering
+\caption{Societal consequences of tenfold robots per operator.}
+\label{tab:tenx-robots}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{@{}L{3.1cm}Y@{}}
+\toprule
+Question & Answer \\
+\midrule
+Who benefits, and through which mechanisms? & Plants, through \emph{labour
+productivity}: up to 90\% fewer operators per robot; robot and autonomy vendors,
+through \emph{more robots and software sold}; operators who become supervisors,
+through \emph{skill upgrading}; customers, possibly through lower prices. \\
+Who is disadvantaged, and at which level? & \emph{Individuals}: operators whose
+tasks are automated lose their jobs, while those who remain carry more load and
+responsibility. \emph{Organisations}: firms without autonomy capability fall
+behind. \emph{Regions}: towns that depend on plant employment lose jobs even if
+the plant stays. \emph{Nations}: fewer industrial jobs per unit of output, with
+effects on tax bases and vocational training. \\
+New behaviours, practices or markets & Fleet supervisor as a profession,
+exception handling as a service, autonomy software as a service, markets for
+operator demonstrations as training data, and robot-to-operator ratios as a
+performance target. \\
+Can negative consequences scale 10$\times$? & Yes: one lapse of attention can
+affect up to ten robots; several robots may need help at the same time and
+overload the operator; long periods of passive monitoring erode attention and
+hands-on skill; job losses scale with the ratio. \\
+New dependencies & Autonomy software and its AI models, the robots' ability to
+detect their own exceptions, alerting systems, and a shrinking number of
+supervisors with hands-on skill. \\
+Shaping conditions & Safety limits on robots per operator, rules on workload
+and attention, worker participation in automation decisions, retraining, rules
+on the use of operator data, and how productivity gains are shared. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ...........................................................................
+\subsection{Comparing the two improvements}\label{sec:tenx-compare}
+
+Table~\ref{tab:tenx-compare} compares the two transformations. Tenfold reach
+mainly \emph{redistributes} industrial work across space: it decides where work
+is done and who can compete for it. Tenfold robots per operator mainly
+\emph{reduces} the amount of human work: it decides how many operators are
+needed and what they do.
+
+\begin{table}[H]
+\centering
+\caption{The two tenfold improvements compared.}
+\label{tab:tenx-compare}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{@{}L{2.8cm}YY@{}}
+\toprule
+ & Tenfold reach & Tenfold robots per operator \\
+\midrule
+Main change & Where industrial work is done & How much human work each robot needs \\
+Main mechanism & Labour pooling and market extension & Labour productivity and substitution \\
+Main winners & Hub regions, large firms, skilled operators & Plants, robot and autonomy vendors, upskilled supervisors \\
+Main losers & Local operators, peripheral and high-wage regions & Operators whose tasks are automated, plant towns \\
+Risk that scales & Breaches, outages and wage competition across a hundredfold area & Errors, overload and skill loss across ten robots \\
+Key dependency & Long-distance networks and prediction & Autonomy software and its AI models \\
+Main governance lever & Cross-border liability and labour law & Limits on workload, retraining, sharing of productivity gains \\
+Distributional dimension most affected & Geographical & Economic and social \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The two improvements also multiply. One hundred operators in a single centre,
+each reaching 1,000\,km and supervising ten robots, could run a thousand robots
+across much of a continent. Combined, they would concentrate industrial work in
+a few hubs and reduce the total number of operators, so that both the
+geographical and the employment effects become larger than either alone.
+
+A tenfold technical gain therefore does not give a tenfold societal benefit.
+Each improvement amplifies different harms as well as benefits, and different
+institutions decide which dominate: cross-border law for reach, and rules on
+work, retraining and the sharing of gains for robots per operator. These
+conditions are the starting point for the scenarios below.
+
+% ---------------------------------------------------------------------------
+\section{Step 4: Alternative futures}\label{sec:futures}
+
+\subsection{Shaping factors and critical uncertainties}
+
+The outcome depends on the factors in Table~\ref{tab:factors}. From them,
+three critical uncertainties follow:
+
+\begin{enumerate}
+  \item \textbf{Does wireless teleoperation leave its niche?} This requires a
+        business case~\cite{lema2017}, private 5G/6G
+        networks~\cite{sachs2019,thabet2025}, affordable devices and safety
+        certification.
+  \item \textbf{Can robots do contact-rich tasks alone?} If so, operators move
+        from acting through robots to supervising
+        them~\cite{haddadin2019,ebrahimzadeh2019}; if not, they stay in the
+        loop~\cite{maier2018}.
+  \item \textbf{Is governance inclusive or concentrated?} Rules on liability,
+        certification and data, open standards and access for small firms
+        spread the benefits; market-led development concentrates them.
+\end{enumerate}
+
+\begin{table}[H]
+\centering
+\caption{Factors that shape the future of industrial teleoperation.}
+\label{tab:factors}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{@{}L{3.2cm}Y@{}}
+\toprule
+Factor & In industrial teleoperation \\
+\midrule
+Economic incentives & Who funds networks and operation centres; a business case beyond hazardous sites; who profits from operator data \\
+Policy and regulation & Liability, safety certification, cross-border labour law, data protection, competition policy \\
+Societal values & Acceptance of remote and monitored work; automation versus augmentation; trust in robots \\
+User behaviour and business models & Teleoperation as a tool, a service or part of a robot platform; operators as employees or gig workers \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Five scenarios for 2040}
+
+Uncertainties 2 and 3 span the scenario matrix (Figure~\ref{fig:matrix});
+uncertainty 1 decides whether teleoperation spreads at all.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{scenario_matrix}
+\caption{Five scenarios for industrial teleoperation in 2040. Desirability
+labels are the author's assessment.}
+\label{fig:matrix}
+\end{figure}
+
+\paragraph{A. Remote Craft (sustainable transformation).} Skilled operators run
+machines from regional hubs or from home and support local technicians, who
+stay in charge. Open standards~\cite{ieee1918_1,ieee1918_1_1} let small firms
+buy remote expertise as a service. Liability and certification are settled,
+operator data is protected, and recordings of operators may not replace them
+without agreement.
+
+\paragraph{B. Offshore Hands (unequal transformation).} Large firms run
+operation centres where labour is cheapest, and manual industrial work moves
+across borders~\cite{baldwin2019}. Operators are monitored movement by
+movement; countries that lose jobs restrict remote work from abroad. This
+extends current trends.
+
+\paragraph{C. Supervised Fleets (sustainable if gains are shared).} Robots do most
+routine work; each operator supervises several robots, handles exceptions and
+teaches by demonstration~\cite{haddadin2019}. Workers have a voice in
+automation, are paid for training data and are retrained for supervisory
+roles. Risks are loss of hands-on skills and dependence on AI.
+
+\paragraph{D. Robot Platforms (unintended transformation).} A few platforms rent
+out robots, networks and AI and own the operator data that trains them.
+Remaining operators are gig workers paid per task, and plants depend on
+systems they cannot inspect, from vendors exposed to geopolitical
+conflict~\cite{ec2023toolbox}.
+
+\paragraph{E. Hazard Niche (no transformation).} No broad business case
+emerges and cabled or on-site work stays cheaper. Teleoperation with touch is
+used only where people cannot safely go, on private networks. This is the most
+likely near-term outcome.
+
+\subsection{Pathways and signposts}
+
+Figure~\ref{fig:pathways} shows how the scenarios branch through three
+decision points. Wide use (Q1, around 2026--2030) needs investment in private
+networks, affordable devices, prediction that works over
+distance~\cite{kroep2025,kokkinis2025} and safety certification. Robot autonomy
+(Q2, around 2030--2033) decides whether operators stay in the loop; policy can
+shift it by requiring human oversight or regulating operator
+data~\cite{maier2018}. Governance (Q3, around 2033--2036) decides between the
+inclusive and concentrated outcomes.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{pathways}
+\caption{Pathways to the five scenarios. Years are indicative.}
+\label{fig:pathways}
+\end{figure}
+
+Signposts show which path is unfolding: private 5G in ordinary factories and
+certified remote operation (toward wide use); robots doing contact-rich tasks
+alone and trade in teleoperation data (toward autonomy); liability rules,
+collective agreements for remote operators and open devices (toward inclusive
+governance); operation centres moving to low-wage countries and closed robot
+platforms (toward concentration).
+
+\subsection{Probable and preferable futures}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{futures_cone}
+\caption{The scenarios in the futures cone~\cite{voros2003}. Placement is the
+author's assessment.}
+\label{fig:cone}
+\end{figure}
+
+\emph{Hazard Niche} and \emph{Offshore Hands} are the probable futures: lab-based
+research, an agenda led by networks and large firms, and no research on work
+or governance point there (Figure~\ref{fig:cone}). \emph{Remote Craft} is the
+preferable future and \emph{Supervised Fleets} is acceptable if the gains from
+automation are shared; both are plausible but not probable. Wild cards include
+prediction that makes intercontinental teleoperation routine~\cite{schulz2024}
+and bans after a fatal attack on a remote robot. Reaching \emph{Remote Craft}
+depends on governance and design, not networks: liability and data rules,
+safe fallback, local technicians kept as back-up, open standards, access for
+small firms, and involvement of workers and unions.
+
+% ---------------------------------------------------------------------------
+\section{Step 5: Implications for research}\label{sec:research}
+
+Figure~\ref{fig:priorities} compares research attention with importance for
+the preferable future. The dominant topics (latency, reliability, testbeds,
+resource allocation) are needed in every scenario but do not decide which one
+arises. The deciding topics are neglected: jobs and wages (no record),
+liability (none on industry), skill retention (2 records), shared autonomy (4)
+and safe fallback (7). Only security is both important and widely studied.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{research_priorities}
+\caption{Research attention in the 172 records (log scale) versus importance
+for the preferable future (assessment).}
+\label{fig:priorities}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{Priority research questions.}
+\label{tab:questions}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{@{}L{2.6cm}YL{3cm}@{}}
+\toprule
+Area & Research questions & Decides \\
+\midrule
+Work and skills & Which tasks can be done remotely, and how would wages, job
+quality and local skills change? How can remote operation strengthen local
+technicians? & \emph{Remote Craft} vs \emph{Offshore Hands} \\
+Law and governance & Who is liable when a teleoperated robot causes harm? How
+can remote operation be certified? Who owns operator data? & Q3 \\
+Economics & Which applications justify private 5G/6G? Which business models
+include small firms? & Q1 \\
+Shared autonomy & How should control be divided between operator and robots,
+and how many robots can one operator supervise safely? & Q2 \\
+Human factors & How do delay, prediction and haptic feedback affect workload
+and errors over a working day? & All scenarios \\
+Safety and resilience & What should a robot do when the network, edge cloud or
+prediction fails? How can open standards reduce lock-in? & Guards against
+\emph{Robot Platforms} \\
+Real-world evidence & How do systems perform in real plants with real operators
+over long periods? & Tests all assumptions \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Researchers in industrial teleoperation can contribute by anticipating
+indirect and systemic effects, stating whether systems are designed to augment
+or replace operators, weighing rebound effects and dependencies alongside
+latency gains, and working with social scientists, lawyers, ergonomists,
+unions and operators~\cite{stilgoe2013}. Since more than half of the records
+are funded, funders can steer this by requiring assessment of effects on work
+and supporting trials in real plants.
+
+\paragraph{Assumptions.} The analysis assumes that prediction can make
+teleoperation tolerate about 10\,ms (reach figures are upper bounds); that one
+operator could supervise up to ten robots (hypothetical); that robots will not be fully
+autonomous in contact-rich tasks before 2030; that the telemigration of service
+work partly carries over to industrial work; and that keyword counts indicate research attention. Scenario
+desirability is the author's assessment and should be tested with operators,
+firms, unions and regulators.
+
+% ---------------------------------------------------------------------------
+\section{Conclusion}
+
+Industrial teleoperation over the Tactile Internet is well developed at the
+technology and application levels, while the system and society levels, where
+its largest consequences arise, are hardly studied. Its benefits are real, but
+so are its risks to safety, jobs and skills and its new dependencies, and a
+tenfold technical gain would amplify both. Current
+trends lead to a hazard niche or to offshore operation centres. The preferable future, in which operators work
+from near home and support local technicians who stay in charge, requires
+choices on liability, operator data, standards and worker involvement made
+while the technology is still taking shape. Technology creates the
+possibilities; society decides what they become.
+
+\bibliographystyle{IEEEtran}
+\bibliography{teleoperation}
+
+% ---------------------------------------------------------------------------
+\appendix
+\section{Method of the citation analysis}\label{app:method}
+
+The analysis uses 500 \wos{} records on the Tactile Internet, exported with
+their full reference lists on 13 November 2026. Of the 488 records from 2014
+onwards, 172 were identified as dealing with industry or teleoperation by
+searching title, keywords and abstract for \emph{industry} (industrial,
+manufacturing, factory, production) and \emph{teleoperation} (teleoperation,
+remote control or operation, telerobotics, master--slave, leader--follower,
+bilateral control): 112 on industry, 80 on teleoperation and 20 on both. The
+teleoperation set also includes remote control of vehicles, drones and
+surgical robots, which share the same network and haptic technology.
+Groups and research topics were counted in the same way with word lists. The
+counts are approximate: matching can include passing mentions and miss other
+wording, and the count for real-world trials includes some lab platforms.
+Group positions and topic importance are the author's assessment.
+
+\end{document}
