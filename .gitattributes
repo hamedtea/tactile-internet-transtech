@@ -1,0 +1,7 @@
+# Count the Python code and the LaTeX reports in GitHub's language bar
+*.py   linguist-detectable=true
+*.tex  linguist-detectable=true
+# Don't count generated or data files
+results/**   linguist-generated=true
+data/**      linguist-vendored=true
+*.pdf        linguist-generated=true

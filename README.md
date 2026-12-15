@@ -117,6 +117,42 @@ Counts describe the 500-record sample, not all of the 794 records Web of Science
 the topic. Keyword matching counts passing mentions and misses other wordings. Group
 boundaries depend on thresholds and on the random seed. See `VALIDATION.md`.
 
+## How to cite
+
+If you use this code, data or the reports, please cite:
+
+> Talebian, H. (2026). *Tactile Internet bibliometrics: reference-graph analysis of Web of
+> Science records* (Version 1.0.0) [Python code, data and LaTeX reports]. Mid Sweden University.
+> https://github.com/hamedtea/tactile-internet-transtech
+
+```bibtex
+@software{talebian2026tactile,
+  author       = {Talebian, Hamed},
+  title        = {Tactile Internet bibliometrics: reference-graph analysis of
+                  {Web of Science} records},
+  year         = {2026},
+  version      = {1.0.0},
+  organization = {Mid Sweden University},
+  url          = {https://github.com/hamedtea/tactile-internet-transtech},
+  note         = {Python analysis code (src/tactile\_biblio) and LaTeX reports (reports/)}
+}
+```
+
+The repository contains two parts that belong together:
+
+| Part | Folder | Language |
+|---|---|---|
+| Citation analysis (co-citation, bibliographic coupling, keyword matching, figures) | `src/tactile_biblio/`, `config/`, `tests/` | Python 3.10+ |
+| Reports built on the analysis | `reports/01_…` to `reports/04_…` | LaTeX (pdfLaTeX + BibTeX) |
+
+## Use of AI assistance
+
+The Python code, figures and LaTeX drafts were developed with the help of
+**Claude (Anthropic)**, an AI assistant, under the direction of the author. Claude wrote and
+revised code and text on request. The author defined the research questions, chose the
+data and method, checked the results against the Web of Science data, and is responsible
+for all content, interpretations and conclusions.
+
 ## Licence
 
 Code: MIT (see `LICENSE`). The reports are © Hamed Talebian. The Web of Science data are
